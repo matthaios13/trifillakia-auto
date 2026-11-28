@@ -196,7 +196,8 @@
     "zTf6hLMmJlI",
     "FXrUdYGybIs",
     "XO61_quk-KY",
-    "ne8z_RDSyQI"
+    "ne8z_RDSyQI",
+    "KSHHKtklzsI"
   ],
   "log": [
     {
@@ -3116,7 +3117,22 @@
       "youtube": "https://youtube.com/shorts/6mFBbcvTMDk",
       "yt_id": "6mFBbcvTMDk",
       "yt_uploaded": "2026-11-28T18:33:45.929785+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-11-28 21:30",
+      "source_id": "KSHHKtklzsI",
+      "source_title": "1995-96 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΗΡΑΚΛΗΣ Θ. 85-74 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟ ΚΥΠΕΛΛΟ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 🏆 ΠΑΟ – ΗΡΑΚΛΗΣ 85-74 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/SFl_GIDvJ5s",
+      "yt_id": "SFl_GIDvJ5s",
+      "yt_uploaded": "2026-11-28T19:30:25.232762+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgTAqHltAiu/",
+      "facebook": "https://www.facebook.com/reel/1151271510826432/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
