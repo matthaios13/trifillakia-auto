@@ -3101,10 +3101,22 @@
       "youtube": "https://youtube.com/shorts/Gq7wKNdNm5I",
       "yt_id": "Gq7wKNdNm5I",
       "yt_uploaded": "2026-11-28T17:00:30.012025+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgSvfL4qyBv/",
       "facebook": "https://www.facebook.com/reel/1029711519388780/",
       "errors": []
+    },
+    {
+      "slot": "show trif-PcjD-PqIGrA-1",
+      "kind": "show_short",
+      "source_id": "show:trif-PcjD-PqIGrA-1",
+      "source_title": "PAO INSIDE",
+      "title": "Καμία καταστροφολογία σε περίπτωση ήττας | PAO INSIDE #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/6mFBbcvTMDk",
+      "yt_id": "6mFBbcvTMDk",
+      "yt_uploaded": "2026-11-28T18:33:45.929785+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
