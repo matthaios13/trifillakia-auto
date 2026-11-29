@@ -203,7 +203,8 @@
     "IoOlW-Qb-xg",
     "-zMBgw9SDKc",
     "jQkBHV80Y8U",
-    "EwrCWlm30NQ"
+    "EwrCWlm30NQ",
+    "n3NStRFZ6qI"
   ],
   "log": [
     {
@@ -3265,6 +3266,22 @@
       "instagram": "https://www.instagram.com/reel/DgVURi7BlJq/",
       "facebook": "https://www.facebook.com/reel/1679518416999099/",
       "errors": []
+    },
+    {
+      "slot": "2026-11-29 21:30",
+      "source_id": "n3NStRFZ6qI",
+      "source_title": "1976-77 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 86-93",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1976! 📼 ΑΕΚ – ΠΑΟ 86-93 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/K99sAaBoNOo",
+      "yt_id": "K99sAaBoNOo",
+      "yt_uploaded": "2026-11-29T19:30:20.188652+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1135798555743616/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AilidBZO4Pb66qZvSH4x_rV\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
