@@ -3158,7 +3158,7 @@
       "youtube": "https://youtube.com/shorts/Ou1FSGX272c",
       "yt_id": "Ou1FSGX272c",
       "yt_uploaded": "2026-11-29T08:00:19.962343+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUWd0wKaTD/",
       "facebook": "https://www.facebook.com/reel/3659562334207784/",
       "errors": []
@@ -3173,10 +3173,22 @@
       "youtube": "https://youtube.com/shorts/lC0nIRuBXOA",
       "yt_id": "lC0nIRuBXOA",
       "yt_uploaded": "2026-11-29T08:10:20.985600+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUXm4Qs2VK/",
       "facebook": "https://www.facebook.com/reel/1181909617830409/",
       "errors": []
+    },
+    {
+      "slot": "show trif-PcjD-PqIGrA-3",
+      "kind": "show_short",
+      "source_id": "show:trif-PcjD-PqIGrA-3",
+      "source_title": "PAO INSIDE",
+      "title": "Γιατί δεν τιμωρείται ποτέ ο Καραπαπάς; | PAO INSIDE #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/nABzJqLtNOs",
+      "yt_id": "nABzJqLtNOs",
+      "yt_uploaded": "2026-11-29T09:04:58.017984+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
