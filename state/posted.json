@@ -200,7 +200,8 @@
     "KSHHKtklzsI",
     "bsN_759rYQ4",
     "tG_t7U5CW08",
-    "IoOlW-Qb-xg"
+    "IoOlW-Qb-xg",
+    "-zMBgw9SDKc"
   ],
   "log": [
     {
@@ -3201,7 +3202,7 @@
       "youtube": "https://youtube.com/shorts/icgbYcdrUko",
       "yt_id": "icgbYcdrUko",
       "yt_uploaded": "2026-11-29T10:28:12.224825+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-11-29 12:30",
@@ -3213,9 +3214,24 @@
       "youtube": "https://youtube.com/shorts/AMrO9u6pVvQ",
       "yt_id": "AMrO9u6pVvQ",
       "yt_uploaded": "2026-11-29T10:30:24.955848+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUno4QB1De/",
       "facebook": "https://www.facebook.com/reel/1811321656824697/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-29 14:00",
+      "source_id": "-zMBgw9SDKc",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΕΚ 1964/65",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΕΚ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/PidQxAdv3Ks",
+      "yt_id": "PidQxAdv3Ks",
+      "yt_uploaded": "2026-11-29T12:01:14.372844+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgUyByONWFH/",
+      "facebook": "https://www.facebook.com/reel/4584760755139607/",
       "errors": []
     }
   ],
