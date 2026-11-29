@@ -201,7 +201,8 @@
     "bsN_759rYQ4",
     "tG_t7U5CW08",
     "IoOlW-Qb-xg",
-    "-zMBgw9SDKc"
+    "-zMBgw9SDKc",
+    "jQkBHV80Y8U"
   ],
   "log": [
     {
@@ -3229,9 +3230,24 @@
       "youtube": "https://youtube.com/shorts/PidQxAdv3Ks",
       "yt_id": "PidQxAdv3Ks",
       "yt_uploaded": "2026-11-29T12:01:14.372844+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUyByONWFH/",
       "facebook": "https://www.facebook.com/reel/4584760755139607/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-29 17:00",
+      "source_id": "jQkBHV80Y8U",
+      "source_title": "1993-94 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΝΙΩΝΙΟΣ 87-70",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΑΟ – ΠΑΝΙΩΝΙΟΣ 87-70 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/jhwqp8_xzFo",
+      "yt_id": "jhwqp8_xzFo",
+      "yt_uploaded": "2026-11-29T15:00:22.132382+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgVGh_Lgnhh/",
+      "facebook": "https://www.facebook.com/reel/2327419131160017/",
       "errors": []
     }
   ],
