@@ -209,7 +209,8 @@
     "zyA7eC94uw4",
     "rPkIZZ7KRIQ",
     "Imo_RszQRO4",
-    "gSkU9TrEy7k"
+    "gSkU9TrEy7k",
+    "i_S8btbygOU"
   ],
   "log": [
     {
@@ -3382,9 +3383,24 @@
       "youtube": "https://youtube.com/shorts/v4u-6j-Oyr8",
       "yt_id": "v4u-6j-Oyr8",
       "yt_uploaded": "2026-11-30T15:00:31.621341+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgXrdTJTuJZ/",
       "facebook": "https://www.facebook.com/reel/1990446209005770/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-30 19:00",
+      "source_id": "i_S8btbygOU",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΡΗΣ 1967/68",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 5-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/CJAXQC_Iao8",
+      "yt_id": "CJAXQC_Iao8",
+      "yt_uploaded": "2026-11-30T17:00:31.455237+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgX5E30gUf6/",
+      "facebook": "https://www.facebook.com/reel/2250329385523006/",
       "errors": []
     }
   ],
