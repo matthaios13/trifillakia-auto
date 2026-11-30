@@ -207,7 +207,8 @@
     "n3NStRFZ6qI",
     "rY5pvMtPd7o",
     "zyA7eC94uw4",
-    "rPkIZZ7KRIQ"
+    "rPkIZZ7KRIQ",
+    "Imo_RszQRO4"
   ],
   "log": [
     {
@@ -3350,9 +3351,24 @@
       "youtube": "https://youtube.com/shorts/kO4cEcX3k8g",
       "yt_id": "kO4cEcX3k8g",
       "yt_uploaded": "2026-11-30T10:30:28.002018+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgXMcSaSU8J/",
       "facebook": "https://www.facebook.com/reel/1817560779525647/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-30 14:00",
+      "source_id": "Imo_RszQRO4",
+      "source_title": "ΠΑΝΗΛΕΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1983/84",
+      "title": "🔥 ΠΑΝΗΛΕΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-5! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/1fnuWgZGYTY",
+      "yt_id": "1fnuWgZGYTY",
+      "yt_uploaded": "2026-11-30T12:00:29.008452+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXWxxDCHSs/",
+      "facebook": "https://www.facebook.com/reel/28744288155249430/",
       "errors": []
     }
   ],
