@@ -206,7 +206,8 @@
     "EwrCWlm30NQ",
     "n3NStRFZ6qI",
     "rY5pvMtPd7o",
-    "zyA7eC94uw4"
+    "zyA7eC94uw4",
+    "rPkIZZ7KRIQ"
   ],
   "log": [
     {
@@ -3337,7 +3338,22 @@
       "youtube": "https://youtube.com/shorts/ZpST9Yi6W_A",
       "yt_id": "ZpST9Yi6W_A",
       "yt_uploaded": "2026-11-30T09:26:16.617816+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-11-30 12:30",
+      "source_id": "rPkIZZ7KRIQ",
+      "source_title": "1991-92 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΣΕΝ ΚΕΝΤΕΝ 77-62",
+      "title": "ΤΟ ΤΡΙΦΥΛΛΙ ΛΑΜΠΕΙ ΣΤΗΝ ΕΥΡΩΠΗ! ☘️ ΠΑΟ – ΣΕΝ ΚΕΝΤΕΝ 77-62 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/kO4cEcX3k8g",
+      "yt_id": "kO4cEcX3k8g",
+      "yt_uploaded": "2026-11-30T10:30:28.002018+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXMcSaSU8J/",
+      "facebook": "https://www.facebook.com/reel/1817560779525647/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
