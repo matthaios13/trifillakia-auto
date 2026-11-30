@@ -3282,6 +3282,18 @@
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AilidBZO4Pb66qZvSH4x_rV\"}}"
       ]
+    },
+    {
+      "slot": "show trif-Q43E0_a7p9c-2",
+      "kind": "show_short",
+      "source_id": "show:trif-Q43E0_a7p9c-2",
+      "source_title": "PITCH TALK",
+      "title": "Ο Γιάνκουσιτς μπορεί να λύσει τα χέρια του Νίστρουπ | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/KBMSbzTOrog",
+      "yt_id": "KBMSbzTOrog",
+      "yt_uploaded": "2026-11-30T07:56:11.118563+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
