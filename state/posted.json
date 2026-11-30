@@ -3414,10 +3414,22 @@
       "youtube": "https://youtube.com/shorts/ZQXeYtk0jtc",
       "yt_id": "ZQXeYtk0jtc",
       "yt_uploaded": "2026-11-30T19:30:28.231818+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgYKSrQClUK/",
       "facebook": "https://www.facebook.com/reel/1706292430856053/",
       "errors": []
+    },
+    {
+      "slot": "show trif-MxeUpgrZb7g-2",
+      "kind": "show_short",
+      "source_id": "show:trif-MxeUpgrZb7g-2",
+      "source_title": "PAO INSIDE",
+      "title": "Ο Παναθηναϊκός χρειάζεται έναν Κάγκουα | PAO INSIDE #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/yzKWfZ9ziYU",
+      "yt_id": "yzKWfZ9ziYU",
+      "yt_uploaded": "2026-11-30T22:02:56.173608+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
