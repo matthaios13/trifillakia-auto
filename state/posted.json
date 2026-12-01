@@ -215,7 +215,8 @@
     "Y8rZaUMOcpQ",
     "ssGdLheeFQU",
     "WNVvUH4rX6k",
-    "NeOU-A6YygI"
+    "NeOU-A6YygI",
+    "z67Ld85t-z0"
   ],
   "log": [
     {
@@ -3502,9 +3503,24 @@
       "youtube": "https://youtube.com/shorts/3sLnq0Iw4aI",
       "yt_id": "3sLnq0Iw4aI",
       "yt_uploaded": "2026-12-01T12:00:27.883411+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgZ7iR1p2a6/",
       "facebook": "https://www.facebook.com/reel/3337328213120896/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 17:00",
+      "source_id": "z67Ld85t-z0",
+      "source_title": "2015-16 ΟΣΦΠ-ΠΑΝΑΘΗΝΑΙΚΟΣ 64-70",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΟ 64-70 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/KxBvp7-EGXk",
+      "yt_id": "KxBvp7-EGXk",
+      "yt_uploaded": "2026-12-01T15:00:32.332252+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgaQJCuRyAD/",
+      "facebook": "https://www.facebook.com/reel/1232770362707137/",
       "errors": []
     }
   ],
