@@ -214,7 +214,8 @@
     "peyeZGOKmTs",
     "Y8rZaUMOcpQ",
     "ssGdLheeFQU",
-    "WNVvUH4rX6k"
+    "WNVvUH4rX6k",
+    "NeOU-A6YygI"
   ],
   "log": [
     {
@@ -3489,6 +3490,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgZxOwZBLqs/",
       "facebook": "https://www.facebook.com/reel/1484672363591493/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 14:00",
+      "source_id": "NeOU-A6YygI",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΕΚ 1963/64",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΕΚ 5-4! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3sLnq0Iw4aI",
+      "yt_id": "3sLnq0Iw4aI",
+      "yt_uploaded": "2026-12-01T12:00:27.883411+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgZ7iR1p2a6/",
+      "facebook": "https://www.facebook.com/reel/3337328213120896/",
       "errors": []
     }
   ],
