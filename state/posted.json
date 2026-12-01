@@ -216,7 +216,8 @@
     "ssGdLheeFQU",
     "WNVvUH4rX6k",
     "NeOU-A6YygI",
-    "z67Ld85t-z0"
+    "z67Ld85t-z0",
+    "9aISUFG-Jns"
   ],
   "log": [
     {
@@ -3518,9 +3519,24 @@
       "youtube": "https://youtube.com/shorts/KxBvp7-EGXk",
       "yt_id": "KxBvp7-EGXk",
       "yt_uploaded": "2026-12-01T15:00:32.332252+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgaQJCuRyAD/",
       "facebook": "https://www.facebook.com/reel/1232770362707137/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 19:00",
+      "source_id": "9aISUFG-Jns",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΛΑΜΙΑ 2017/18",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΛΑΜΙΑ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/rr-LTwfC8Pw",
+      "yt_id": "rr-LTwfC8Pw",
+      "yt_uploaded": "2026-12-01T17:00:42.147537+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgad5JkKV2P/",
+      "facebook": "https://www.facebook.com/reel/1833798577564115/",
       "errors": []
     }
   ],
