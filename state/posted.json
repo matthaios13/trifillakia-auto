@@ -212,7 +212,8 @@
     "gSkU9TrEy7k",
     "i_S8btbygOU",
     "peyeZGOKmTs",
-    "Y8rZaUMOcpQ"
+    "Y8rZaUMOcpQ",
+    "ssGdLheeFQU"
   ],
   "log": [
     {
@@ -3442,9 +3443,24 @@
       "youtube": "https://youtube.com/shorts/ZhNmrpfnC9U",
       "yt_id": "ZhNmrpfnC9U",
       "yt_uploaded": "2026-12-01T07:10:22.760498+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgZaVb_y5Zl/",
       "facebook": "https://www.facebook.com/reel/1645040380642595/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 10:00",
+      "source_id": "ssGdLheeFQU",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΤΡΟΜΗΤΟΣ 1974/75",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΤΡΟΜΗΤΟΣ 4-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/0iU113ZRabM",
+      "yt_id": "0iU113ZRabM",
+      "yt_uploaded": "2026-12-01T08:00:28.071518+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgZgERBpsse/",
+      "facebook": "https://www.facebook.com/reel/1138930725432766/",
       "errors": []
     }
   ],
