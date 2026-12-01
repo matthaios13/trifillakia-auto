@@ -213,7 +213,8 @@
     "i_S8btbygOU",
     "peyeZGOKmTs",
     "Y8rZaUMOcpQ",
-    "ssGdLheeFQU"
+    "ssGdLheeFQU",
+    "WNVvUH4rX6k"
   ],
   "log": [
     {
@@ -3473,7 +3474,22 @@
       "youtube": "https://youtube.com/shorts/gw7lc7YwAk8",
       "yt_id": "gw7lc7YwAk8",
       "yt_uploaded": "2026-12-01T09:03:51.868296+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-01 12:30",
+      "source_id": "WNVvUH4rX6k",
+      "source_title": "2009-10 ΠΑΝΕΛΛΗΝΙΟΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 63-75",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΑΝΕΛΛΗΝΙΟΣ – ΠΑΟ 63-75 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/bYB8BnlpX9U",
+      "yt_id": "bYB8BnlpX9U",
+      "yt_uploaded": "2026-12-01T10:30:26.606874+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgZxOwZBLqs/",
+      "facebook": "https://www.facebook.com/reel/1484672363591493/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
