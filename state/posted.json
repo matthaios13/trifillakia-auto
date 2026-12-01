@@ -217,7 +217,8 @@
     "WNVvUH4rX6k",
     "NeOU-A6YygI",
     "z67Ld85t-z0",
-    "9aISUFG-Jns"
+    "9aISUFG-Jns",
+    "ndrOxWD-ioA"
   ],
   "log": [
     {
@@ -3534,9 +3535,24 @@
       "youtube": "https://youtube.com/shorts/rr-LTwfC8Pw",
       "yt_id": "rr-LTwfC8Pw",
       "yt_uploaded": "2026-12-01T17:00:42.147537+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgad5JkKV2P/",
       "facebook": "https://www.facebook.com/reel/1833798577564115/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 21:30",
+      "source_id": "ndrOxWD-ioA",
+      "source_title": "1968-69 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΜΠΕΝΦΙΚΑ 111-70",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΗ ΣΕΖΟΝ 1968-69! 📼 ΠΑΟ – ΜΠΕΝΦΙΚΑ 111-70 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/rvhgOJkzrbc",
+      "yt_id": "rvhgOJkzrbc",
+      "yt_uploaded": "2026-12-01T19:41:01.378722+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgawPTAzizE/",
+      "facebook": "https://www.facebook.com/reel/29308180155509406/",
       "errors": []
     }
   ],
