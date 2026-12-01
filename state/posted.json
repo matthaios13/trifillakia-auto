@@ -3550,10 +3550,22 @@
       "youtube": "https://youtube.com/shorts/rvhgOJkzrbc",
       "yt_id": "rvhgOJkzrbc",
       "yt_uploaded": "2026-12-01T19:41:01.378722+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgawPTAzizE/",
       "facebook": "https://www.facebook.com/reel/29308180155509406/",
       "errors": []
+    },
+    {
+      "slot": "show trif-LvpB5vb3rno-2",
+      "kind": "show_short",
+      "source_id": "show:trif-LvpB5vb3rno-2",
+      "source_title": "ROI MAT SHOW",
+      "title": "Ντεφράι: ο κορυφαίος στόπερ της δεκαετίας; | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/16rKCNZ-fMg",
+      "yt_id": "16rKCNZ-fMg",
+      "yt_uploaded": "2026-12-01T22:01:16.050296+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
