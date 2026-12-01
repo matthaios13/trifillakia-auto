@@ -3458,10 +3458,22 @@
       "youtube": "https://youtube.com/shorts/0iU113ZRabM",
       "yt_id": "0iU113ZRabM",
       "yt_uploaded": "2026-12-01T08:00:28.071518+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgZgERBpsse/",
       "facebook": "https://www.facebook.com/reel/1138930725432766/",
       "errors": []
+    },
+    {
+      "slot": "show trif-Umqf6RnWZ8c-3",
+      "kind": "show_short",
+      "source_id": "show:trif-Umqf6RnWZ8c-3",
+      "source_title": "ROI MAT SHOW",
+      "title": "Το λάθος του καλοκαιριού ήταν το εξτρέμ | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/gw7lc7YwAk8",
+      "yt_id": "gw7lc7YwAk8",
+      "yt_uploaded": "2026-12-01T09:03:51.868296+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
