@@ -3598,6 +3598,18 @@
       "instagram": "https://www.instagram.com/reel/DgcE3e_t5vw/",
       "facebook": "https://www.facebook.com/reel/1874848203827727/",
       "errors": []
+    },
+    {
+      "slot": "show trif-Q43E0_a7p9c-1",
+      "kind": "show_short",
+      "source_id": "show:trif-Q43E0_a7p9c-1",
+      "source_title": "PITCH TALK",
+      "title": "Ο Μπεργκ θα είναι από τις καλύτερες μεταγραφές | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/fyDM6DoUZjU",
+      "yt_id": "fyDM6DoUZjU",
+      "yt_uploaded": "2026-12-02T09:07:55.326800+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
