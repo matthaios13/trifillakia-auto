@@ -223,7 +223,8 @@
     "FvYzqQ0xmQE",
     "n7DRrDYIp2k",
     "7VL1meD3u-E",
-    "X6X_ZFyGtVk"
+    "X6X_ZFyGtVk",
+    "ElzMgMnmN1g"
   ],
   "log": [
     {
@@ -3654,9 +3655,24 @@
       "youtube": "https://youtube.com/shorts/qgho5r31Lmo",
       "yt_id": "qgho5r31Lmo",
       "yt_uploaded": "2026-12-02T15:00:26.966969+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgc07Q_h3NJ/",
       "facebook": "https://www.facebook.com/reel/1840255530427483/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 19:00",
+      "source_id": "ElzMgMnmN1g",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΡΗΣ 1976/77",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 4-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yA5MSIi_igU",
+      "yt_id": "yA5MSIi_igU",
+      "yt_uploaded": "2026-12-02T17:00:27.523252+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgdCunqI4yh/",
+      "facebook": "https://www.facebook.com/reel/2409307889606411/",
       "errors": []
     }
   ],
