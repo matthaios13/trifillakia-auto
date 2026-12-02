@@ -219,7 +219,8 @@
     "z67Ld85t-z0",
     "9aISUFG-Jns",
     "ndrOxWD-ioA",
-    "mkiQ6K0X6OQ"
+    "mkiQ6K0X6OQ",
+    "FvYzqQ0xmQE"
   ],
   "log": [
     {
@@ -3578,9 +3579,24 @@
       "youtube": "https://youtube.com/shorts/GKFsZ0HLHZs",
       "yt_id": "GKFsZ0HLHZs",
       "yt_uploaded": "2026-12-02T07:00:26.554871+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgb9_3CS839/",
       "facebook": "https://www.facebook.com/reel/1165317342777796/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 10:00",
+      "source_id": "FvYzqQ0xmQE",
+      "source_title": "ΜΑΚΕΔΟΝΙΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1985/86",
+      "title": "🔥 ΜΑΚΕΔΟΝΙΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/YiBRMEkl5v4",
+      "yt_id": "YiBRMEkl5v4",
+      "yt_uploaded": "2026-12-02T08:00:30.738403+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcE3e_t5vw/",
+      "facebook": "https://www.facebook.com/reel/1874848203827727/",
       "errors": []
     }
   ],
