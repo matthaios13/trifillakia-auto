@@ -221,7 +221,8 @@
     "ndrOxWD-ioA",
     "mkiQ6K0X6OQ",
     "FvYzqQ0xmQE",
-    "n7DRrDYIp2k"
+    "n7DRrDYIp2k",
+    "7VL1meD3u-E"
   ],
   "log": [
     {
@@ -3622,9 +3623,24 @@
       "youtube": "https://youtube.com/shorts/gkxj4XudE-8",
       "yt_id": "gkxj4XudE-8",
       "yt_uploaded": "2026-12-02T10:30:24.512773+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcWBfGssYM/",
       "facebook": "https://www.facebook.com/reel/4552820628303460/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 14:00",
+      "source_id": "7VL1meD3u-E",
+      "source_title": "ΛΑΓΚΑΔΑΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1982/83",
+      "title": "🔥 ΛΑΓΚΑΔΑΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/BBGizH2xQ9g",
+      "yt_id": "BBGizH2xQ9g",
+      "yt_uploaded": "2026-12-02T12:00:30.715415+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcgVRjMY5X/",
+      "facebook": "https://www.facebook.com/reel/1717515909980942/",
       "errors": []
     }
   ],
