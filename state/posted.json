@@ -224,7 +224,8 @@
     "n7DRrDYIp2k",
     "7VL1meD3u-E",
     "X6X_ZFyGtVk",
-    "ElzMgMnmN1g"
+    "ElzMgMnmN1g",
+    "PQQDTquzaH0"
   ],
   "log": [
     {
@@ -3670,9 +3671,24 @@
       "youtube": "https://youtube.com/shorts/yA5MSIi_igU",
       "yt_id": "yA5MSIi_igU",
       "yt_uploaded": "2026-12-02T17:00:27.523252+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgdCunqI4yh/",
       "facebook": "https://www.facebook.com/reel/2409307889606411/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 21:30",
+      "source_id": "PQQDTquzaH0",
+      "source_title": "2003-04 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΜΑΡΟΥΣΙ 77-66",
+      "title": "ΕΤΣΙ ΠΑΙΖΕΙ ΤΟ ΤΡΙΦΥΛΛΙ! ☘️ ΠΑΟ – ΜΑΡΟΥΣΙ 77-66 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/jP7w6-_740k",
+      "yt_id": "jP7w6-_740k",
+      "yt_uploaded": "2026-12-02T19:30:26.128339+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgdT7Lvxc0R/",
+      "facebook": "https://www.facebook.com/reel/1639271343849591/",
       "errors": []
     }
   ],
