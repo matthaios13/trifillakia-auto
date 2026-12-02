@@ -222,7 +222,8 @@
     "mkiQ6K0X6OQ",
     "FvYzqQ0xmQE",
     "n7DRrDYIp2k",
-    "7VL1meD3u-E"
+    "7VL1meD3u-E",
+    "X6X_ZFyGtVk"
   ],
   "log": [
     {
@@ -3638,9 +3639,24 @@
       "youtube": "https://youtube.com/shorts/BBGizH2xQ9g",
       "yt_id": "BBGizH2xQ9g",
       "yt_uploaded": "2026-12-02T12:00:30.715415+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcgVRjMY5X/",
       "facebook": "https://www.facebook.com/reel/1717515909980942/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 17:00",
+      "source_id": "X6X_ZFyGtVk",
+      "source_title": "1998-99 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 59-56",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 59-56 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/qgho5r31Lmo",
+      "yt_id": "qgho5r31Lmo",
+      "yt_uploaded": "2026-12-02T15:00:26.966969+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgc07Q_h3NJ/",
+      "facebook": "https://www.facebook.com/reel/1840255530427483/",
       "errors": []
     }
   ],
