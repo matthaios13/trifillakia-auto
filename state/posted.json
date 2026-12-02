@@ -220,7 +220,8 @@
     "9aISUFG-Jns",
     "ndrOxWD-ioA",
     "mkiQ6K0X6OQ",
-    "FvYzqQ0xmQE"
+    "FvYzqQ0xmQE",
+    "n7DRrDYIp2k"
   ],
   "log": [
     {
@@ -3609,7 +3610,22 @@
       "youtube": "https://youtube.com/shorts/fyDM6DoUZjU",
       "yt_id": "fyDM6DoUZjU",
       "yt_uploaded": "2026-12-02T09:07:55.326800+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-02 12:30",
+      "source_id": "n7DRrDYIp2k",
+      "source_title": "2014-15 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΠΟΛΛΩΝ Π. 68-53 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟ ΚΥΠΕΛΛΟ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 🏆 ΠΑΟ – ΑΠΟΛΛΩΝ ΠΑΤΡΑΣ 68-53 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/gkxj4XudE-8",
+      "yt_id": "gkxj4XudE-8",
+      "yt_uploaded": "2026-12-02T10:30:24.512773+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcWBfGssYM/",
+      "facebook": "https://www.facebook.com/reel/4552820628303460/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
