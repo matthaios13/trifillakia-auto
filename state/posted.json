@@ -3686,10 +3686,22 @@
       "youtube": "https://youtube.com/shorts/jP7w6-_740k",
       "yt_id": "jP7w6-_740k",
       "yt_uploaded": "2026-12-02T19:30:26.128339+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgdT7Lvxc0R/",
       "facebook": "https://www.facebook.com/reel/1639271343849591/",
       "errors": []
+    },
+    {
+      "slot": "show trif-Q43E0_a7p9c-3",
+      "kind": "show_short",
+      "source_id": "show:trif-Q43E0_a7p9c-3",
+      "source_title": "PITCH TALK",
+      "title": "Τι του αρέσει του Καμαρά στον Παναθηναϊκό | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/-86ntYg984o",
+      "yt_id": "-86ntYg984o",
+      "yt_uploaded": "2026-12-03T07:19:13.947491+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
