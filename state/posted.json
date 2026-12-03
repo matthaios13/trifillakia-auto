@@ -226,7 +226,8 @@
     "X6X_ZFyGtVk",
     "ElzMgMnmN1g",
     "PQQDTquzaH0",
-    "-DMbc2OZZrQ"
+    "-DMbc2OZZrQ",
+    "7BRU4fk3bvo"
   ],
   "log": [
     {
@@ -3728,6 +3729,21 @@
       "errors": [
         "YouTube: The read operation timed out"
       ]
+    },
+    {
+      "slot": "2026-12-03 09:00",
+      "source_id": "7BRU4fk3bvo",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΡΕΣΤΗΣ 1997/98",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1997: ΠΑΟ – ΟΡΕΣΤΗΣ 4-0 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/wZh_FbuA_BY",
+      "yt_id": "wZh_FbuA_BY",
+      "yt_uploaded": "2026-12-03T08:10:23.838504+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgeqzPSBlmA/",
+      "facebook": "https://www.facebook.com/reel/1149290084485190/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
