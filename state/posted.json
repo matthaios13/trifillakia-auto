@@ -231,7 +231,8 @@
     "uom971k8e1o",
     "NnjtBxW5Sag",
     "XeByN_EaZ4U",
-    "OW1fEvepsI8"
+    "OW1fEvepsI8",
+    "7IA_pPaKLRQ"
   ],
   "log": [
     {
@@ -3804,9 +3805,24 @@
       "youtube": "https://youtube.com/shorts/5KbwNClKl7I",
       "yt_id": "5KbwNClKl7I",
       "yt_uploaded": "2026-12-03T17:00:30.951923+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfndZwBhKC/",
       "facebook": "https://www.facebook.com/reel/1435818878538917/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 21:30",
+      "source_id": "7IA_pPaKLRQ",
+      "source_title": "1982-83 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 72-62 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΗ ΣΕΖΟΝ 1982-83! 📼 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 72-62 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Xkj_U7_dB3I",
+      "yt_id": "Xkj_U7_dB3I",
+      "yt_uploaded": "2026-12-03T19:30:25.871276+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgf4pZ8o2Pj/",
+      "facebook": "https://www.facebook.com/reel/1993147381823446/",
       "errors": []
     }
   ],
