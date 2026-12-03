@@ -230,7 +230,8 @@
     "7BRU4fk3bvo",
     "uom971k8e1o",
     "NnjtBxW5Sag",
-    "XeByN_EaZ4U"
+    "XeByN_EaZ4U",
+    "OW1fEvepsI8"
   ],
   "log": [
     {
@@ -3788,9 +3789,24 @@
       "youtube": "https://youtube.com/shorts/xIPMbJLG78E",
       "yt_id": "xIPMbJLG78E",
       "yt_uploaded": "2026-12-03T15:00:28.231838+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfZuDmR7Kf/",
       "facebook": "https://www.facebook.com/reel/1694093535479444/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 19:00",
+      "source_id": "OW1fEvepsI8",
+      "source_title": "ΑΤΡΟΜΗΤΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2011/12",
+      "title": "🔥 ΑΤΡΟΜΗΤΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/5KbwNClKl7I",
+      "yt_id": "5KbwNClKl7I",
+      "yt_uploaded": "2026-12-03T17:00:30.951923+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgfndZwBhKC/",
+      "facebook": "https://www.facebook.com/reel/1435818878538917/",
       "errors": []
     }
   ],
