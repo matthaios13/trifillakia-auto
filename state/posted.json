@@ -225,7 +225,8 @@
     "7VL1meD3u-E",
     "X6X_ZFyGtVk",
     "ElzMgMnmN1g",
-    "PQQDTquzaH0"
+    "PQQDTquzaH0",
+    "-DMbc2OZZrQ"
   ],
   "log": [
     {
@@ -3701,7 +3702,7 @@
       "youtube": "https://youtube.com/shorts/-86ntYg984o",
       "yt_id": "-86ntYg984o",
       "yt_uploaded": "2026-12-03T07:19:13.947491+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-Q43E0_a7p9c-4",
@@ -3713,7 +3714,20 @@
       "youtube": "https://youtube.com/shorts/f-m0Ia5qlWw",
       "yt_id": "f-m0Ia5qlWw",
       "yt_uploaded": "2026-12-03T07:29:30.552159+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-03 10:00",
+      "source_id": "-DMbc2OZZrQ",
+      "source_title": "ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1984/85",
+      "title": "🔥 ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-4! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "instagram": "https://www.instagram.com/reel/DgepxHzpRyl/",
+      "facebook": "https://www.facebook.com/reel/1509574664403298/",
+      "errors": [
+        "YouTube: The read operation timed out"
+      ]
     }
   ],
   "tt_backlog_done": [
