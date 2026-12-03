@@ -229,7 +229,8 @@
     "-DMbc2OZZrQ",
     "7BRU4fk3bvo",
     "uom971k8e1o",
-    "NnjtBxW5Sag"
+    "NnjtBxW5Sag",
+    "XeByN_EaZ4U"
   ],
   "log": [
     {
@@ -3772,9 +3773,24 @@
       "youtube": "https://youtube.com/shorts/g3PbBAxI1-M",
       "yt_id": "g3PbBAxI1-M",
       "yt_uploaded": "2026-12-03T12:00:21.874695+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfFG46MZ9C/",
       "facebook": "https://www.facebook.com/reel/29941052112185465/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 17:00",
+      "source_id": "XeByN_EaZ4U",
+      "source_title": "1967-68 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΣΤΕΑΟΥΑ ΒΟΥΚ. 61-42",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1967! 📼 ΠΑΟ – ΣΤΕΑΟΥΑ ΒΟΥΚΟΥΡΕΣΤΙΟΥ 61-42 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xIPMbJLG78E",
+      "yt_id": "xIPMbJLG78E",
+      "yt_uploaded": "2026-12-03T15:00:28.231838+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgfZuDmR7Kf/",
+      "facebook": "https://www.facebook.com/reel/1694093535479444/",
       "errors": []
     }
   ],
