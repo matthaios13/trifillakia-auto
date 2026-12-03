@@ -227,7 +227,8 @@
     "ElzMgMnmN1g",
     "PQQDTquzaH0",
     "-DMbc2OZZrQ",
-    "7BRU4fk3bvo"
+    "7BRU4fk3bvo",
+    "uom971k8e1o"
   ],
   "log": [
     {
@@ -3743,6 +3744,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgeqzPSBlmA/",
       "facebook": "https://www.facebook.com/reel/1149290084485190/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 12:30",
+      "source_id": "uom971k8e1o",
+      "source_title": "1973-74 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 71-67",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΠΑΟΚ 71-67 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/YDa2k0zAoGU",
+      "yt_id": "YDa2k0zAoGU",
+      "yt_uploaded": "2026-12-03T10:30:25.992888+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dge60fOJ3Vv/",
+      "facebook": "https://www.facebook.com/reel/1546089354008481/",
       "errors": []
     }
   ],
