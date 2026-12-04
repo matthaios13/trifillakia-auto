@@ -233,7 +233,8 @@
     "XeByN_EaZ4U",
     "OW1fEvepsI8",
     "7IA_pPaKLRQ",
-    "w4NcfTGSb44"
+    "w4NcfTGSb44",
+    "DY4rIfWfE7E"
   ],
   "log": [
     {
@@ -3836,7 +3837,7 @@
       "youtube": "https://youtube.com/shorts/q2yzlNuN8SE",
       "yt_id": "q2yzlNuN8SE",
       "yt_uploaded": "2026-12-04T06:57:36.758217+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-MxeUpgrZb7g-3",
@@ -3848,7 +3849,7 @@
       "youtube": "https://youtube.com/shorts/QhXcuRDrTys",
       "yt_id": "QhXcuRDrTys",
       "yt_uploaded": "2026-12-04T07:07:26.898227+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-04 09:00",
@@ -3860,9 +3861,24 @@
       "youtube": "https://youtube.com/shorts/VmBSRYGFm8M",
       "yt_id": "VmBSRYGFm8M",
       "yt_uploaded": "2026-12-04T07:13:25.223539+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DghJEkcC_CM/",
       "facebook": "https://www.facebook.com/reel/3234127266936044/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-04 10:00",
+      "source_id": "DY4rIfWfE7E",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΡΗΣ 1975/76",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 3-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/6zn4yUhsgbg",
+      "yt_id": "6zn4yUhsgbg",
+      "yt_uploaded": "2026-12-04T08:00:25.457882+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DghOgwMTH3U/",
+      "facebook": "https://www.facebook.com/reel/2722695461482824/",
       "errors": []
     }
   ],
