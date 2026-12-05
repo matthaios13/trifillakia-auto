@@ -241,7 +241,8 @@
     "OWwEOwa-1Ts",
     "zrpe51CUlQs",
     "YYBW6xCP_w4",
-    "7LGOE5oyvzQ"
+    "7LGOE5oyvzQ",
+    "EFuu1f2-1L4"
   ],
   "log": [
     {
@@ -3997,7 +3998,7 @@
       "youtube": "https://youtube.com/shorts/ev_4YrxagTw",
       "yt_id": "ev_4YrxagTw",
       "yt_uploaded": "2026-12-05T08:00:22.984433+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgjzPGChlo_/",
       "facebook": "https://www.facebook.com/reel/29351245204524800/",
       "errors": []
@@ -4012,9 +4013,24 @@
       "youtube": "https://youtube.com/shorts/xkbq0K5xYoE",
       "yt_id": "xkbq0K5xYoE",
       "yt_uploaded": "2026-12-05T08:10:19.539787+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgj0YEXydjm/",
       "facebook": "https://www.facebook.com/reel/1161881636740975/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 12:30",
+      "source_id": "EFuu1f2-1L4",
+      "source_title": "1971-72 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 70-56 ΜΠΑΡΑΖ",
+      "title": "ΜΕΓΑΛΗ ΝΙΚΗ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 70-56 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Z7mZXRuNjHE",
+      "yt_id": "Z7mZXRuNjHE",
+      "yt_uploaded": "2026-12-05T10:30:23.299917+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgkEgIBuxGp/",
+      "facebook": "https://www.facebook.com/reel/2443792019694617/",
       "errors": []
     }
   ],
