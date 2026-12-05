@@ -245,7 +245,8 @@
     "EFuu1f2-1L4",
     "4vrUMsKVUzA",
     "1QMUNvQfzQg",
-    "_ZFxbxu10vE"
+    "_ZFxbxu10vE",
+    "kmXppsWyRuM"
   ],
   "log": [
     {
@@ -4076,10 +4077,26 @@
       "youtube": "https://youtube.com/shorts/_LaZ-fMWMQc",
       "yt_id": "_LaZ-fMWMQc",
       "yt_uploaded": "2026-12-05T17:02:12.330957+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgkxPm0BmSf/",
       "facebook": "https://www.facebook.com/reel/1625823319298527/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-05 21:30",
+      "source_id": "kmXppsWyRuM",
+      "source_title": "2000-01 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 84-80",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΑΕΚ 84-80 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/oznhCar5g0w",
+      "yt_id": "oznhCar5g0w",
+      "yt_uploaded": "2026-12-05T19:30:23.763083+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1504179031587964/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AHPF7no55OVYecKG3YuOseC\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
