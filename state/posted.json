@@ -242,7 +242,8 @@
     "zrpe51CUlQs",
     "YYBW6xCP_w4",
     "7LGOE5oyvzQ",
-    "EFuu1f2-1L4"
+    "EFuu1f2-1L4",
+    "4vrUMsKVUzA"
   ],
   "log": [
     {
@@ -4028,9 +4029,24 @@
       "youtube": "https://youtube.com/shorts/Z7mZXRuNjHE",
       "yt_id": "Z7mZXRuNjHE",
       "yt_uploaded": "2026-12-05T10:30:23.299917+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgkEgIBuxGp/",
       "facebook": "https://www.facebook.com/reel/2443792019694617/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 14:00",
+      "source_id": "4vrUMsKVUzA",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΟΚ 1968/69",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/vlNTVFWH0rQ",
+      "yt_id": "vlNTVFWH0rQ",
+      "yt_uploaded": "2026-12-05T12:00:29.138307+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgkOtndtfs1/",
+      "facebook": "https://www.facebook.com/reel/2646070625911449/",
       "errors": []
     }
   ],
