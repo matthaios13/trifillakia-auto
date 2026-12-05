@@ -240,7 +240,8 @@
     "TD33Qm8Evp0",
     "OWwEOwa-1Ts",
     "zrpe51CUlQs",
-    "YYBW6xCP_w4"
+    "YYBW6xCP_w4",
+    "7LGOE5oyvzQ"
   ],
   "log": [
     {
@@ -3984,7 +3985,7 @@
       "youtube": "https://youtube.com/shorts/vMgUc1j2fkE",
       "yt_id": "vMgUc1j2fkE",
       "yt_uploaded": "2026-12-05T07:40:17.302212+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-05 10:00",
@@ -3999,6 +4000,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/DgjzPGChlo_/",
       "facebook": "https://www.facebook.com/reel/29351245204524800/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 09:00",
+      "source_id": "7LGOE5oyvzQ",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΣΕΡΡΑΪΚΟΣ 1976/77",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1976: ΠΑΟ – ΠΑΝΣΕΡΡΑΙΚΟΣ 4-0 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xkbq0K5xYoE",
+      "yt_id": "xkbq0K5xYoE",
+      "yt_uploaded": "2026-12-05T08:10:19.539787+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgj0YEXydjm/",
+      "facebook": "https://www.facebook.com/reel/1161881636740975/",
       "errors": []
     }
   ],
