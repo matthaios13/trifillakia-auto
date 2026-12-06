@@ -247,7 +247,8 @@
     "1QMUNvQfzQg",
     "_ZFxbxu10vE",
     "kmXppsWyRuM",
-    "tk3IFQlzBz8"
+    "tk3IFQlzBz8",
+    "rRiBDbrNEBM"
   ],
   "log": [
     {
@@ -4112,6 +4113,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/DgmYJH4PNSV/",
       "facebook": "https://www.facebook.com/reel/2192240338045285/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-06 09:00",
+      "source_id": "rRiBDbrNEBM",
+      "source_title": "ΑΕΚ  - ΠΑΝΑΘΗΝΑΪΚΟΣ 2020/21",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 2020: ΑΕΚ – ΠΑΟ 1-2 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Y55Y36SH2So",
+      "yt_id": "Y55Y36SH2So",
+      "yt_uploaded": "2026-12-06T08:10:24.410647+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgmZLm6t_io/",
+      "facebook": "https://www.facebook.com/reel/1788976439066709/",
       "errors": []
     }
   ],
