@@ -248,7 +248,8 @@
     "_ZFxbxu10vE",
     "kmXppsWyRuM",
     "tk3IFQlzBz8",
-    "rRiBDbrNEBM"
+    "rRiBDbrNEBM",
+    "eeuGITQ-3NI"
   ],
   "log": [
     {
@@ -4140,7 +4141,7 @@
       "youtube": "https://youtube.com/shorts/fLCtHssgb8c",
       "yt_id": "fLCtHssgb8c",
       "yt_uploaded": "2026-12-06T09:05:56.433771+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-EZuSvBzGYbk-2",
@@ -4152,7 +4153,22 @@
       "youtube": "https://youtube.com/shorts/Op1-KJbEMT8",
       "yt_id": "Op1-KJbEMT8",
       "yt_uploaded": "2026-12-06T09:16:03.996881+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-06 12:30",
+      "source_id": "eeuGITQ-3NI",
+      "source_title": "1992-93 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΝΙΩΝΙΟΣ 72-46",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΑΟ – ΠΑΝΙΩΝΙΟΣ 72-46 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/dPvl1BHFTds",
+      "yt_id": "dPvl1BHFTds",
+      "yt_uploaded": "2026-12-06T10:30:24.804154+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgmpNHKuvip/",
+      "facebook": "https://www.facebook.com/reel/1686342012874740/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
