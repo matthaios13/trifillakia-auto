@@ -4110,7 +4110,7 @@
       "youtube": "https://youtube.com/shorts/HQfYKaWksL0",
       "yt_id": "HQfYKaWksL0",
       "yt_uploaded": "2026-12-06T08:00:21.531723+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgmYJH4PNSV/",
       "facebook": "https://www.facebook.com/reel/2192240338045285/",
       "errors": []
@@ -4125,10 +4125,22 @@
       "youtube": "https://youtube.com/shorts/Y55Y36SH2So",
       "yt_id": "Y55Y36SH2So",
       "yt_uploaded": "2026-12-06T08:10:24.410647+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgmZLm6t_io/",
       "facebook": "https://www.facebook.com/reel/1788976439066709/",
       "errors": []
+    },
+    {
+      "slot": "show trif-EZuSvBzGYbk-1",
+      "kind": "show_short",
+      "source_id": "show:trif-EZuSvBzGYbk-1",
+      "source_title": "ROI MAT SHOW",
+      "title": "Πουλάει η μιζέρια στον Παναθηναϊκό | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/fLCtHssgb8c",
+      "yt_id": "fLCtHssgb8c",
+      "yt_uploaded": "2026-12-06T09:05:56.433771+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
