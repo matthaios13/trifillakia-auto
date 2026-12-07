@@ -257,7 +257,8 @@
     "l4xGPniqJh0",
     "KVekN91e0wA",
     "fVMqlDFADzo",
-    "mebFy8nC7b0"
+    "mebFy8nC7b0",
+    "6bTBbJkrhPU"
   ],
   "log": [
     {
@@ -4317,9 +4318,24 @@
       "youtube": "https://youtube.com/shorts/QO83Nd_wAuE",
       "yt_id": "QO83Nd_wAuE",
       "yt_uploaded": "2026-12-07T12:00:26.165234+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpYTECzP_S/",
       "facebook": "https://www.facebook.com/reel/1042846732197356/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 17:00",
+      "source_id": "6bTBbJkrhPU",
+      "source_title": "2016-17 ΟΣΦΠ-ΠΑΝΑΘΗΝΑΙΚΟΣ 67-77",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΟ 67-77 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/KHz3BSUTVFw",
+      "yt_id": "KHz3BSUTVFw",
+      "yt_uploaded": "2026-12-07T15:00:30.461006+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgps6C3N2IZ/",
+      "facebook": "https://www.facebook.com/reel/1775154420218048/",
       "errors": []
     }
   ],
