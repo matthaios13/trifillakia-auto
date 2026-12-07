@@ -256,7 +256,8 @@
     "pyglnYFvYu4",
     "l4xGPniqJh0",
     "KVekN91e0wA",
-    "fVMqlDFADzo"
+    "fVMqlDFADzo",
+    "mebFy8nC7b0"
   ],
   "log": [
     {
@@ -4301,9 +4302,24 @@
       "youtube": "https://youtube.com/shorts/ZV0vSxjGf-4",
       "yt_id": "ZV0vSxjGf-4",
       "yt_uploaded": "2026-12-07T10:30:29.781945+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpOAaqNFiN/",
       "facebook": "https://www.facebook.com/reel/1860177058463831/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 14:00",
+      "source_id": "mebFy8nC7b0",
+      "source_title": "ΠΑΣ ΓΙΑΝΝΙΝΑ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1987/88",
+      "title": "🔥 ΠΑΣ ΓΙΑΝΝΙΝΑ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/QO83Nd_wAuE",
+      "yt_id": "QO83Nd_wAuE",
+      "yt_uploaded": "2026-12-07T12:00:26.165234+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgpYTECzP_S/",
+      "facebook": "https://www.facebook.com/reel/1042846732197356/",
       "errors": []
     }
   ],
