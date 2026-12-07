@@ -254,7 +254,8 @@
     "ktZhgLgT5b8",
     "Anagwg5Jaog",
     "pyglnYFvYu4",
-    "l4xGPniqJh0"
+    "l4xGPniqJh0",
+    "KVekN91e0wA"
   ],
   "log": [
     {
@@ -4257,7 +4258,7 @@
       "youtube": "https://youtube.com/shorts/ALIDKOswVbk",
       "yt_id": "ALIDKOswVbk",
       "yt_uploaded": "2026-12-07T07:41:12.336900+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-07 10:00",
@@ -4272,6 +4273,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/Dgo82t_h8bB/",
       "facebook": "https://www.facebook.com/reel/29976743342014666/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 09:00",
+      "source_id": "KVekN91e0wA",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΗΡΑΚΛΗΣ 1969/70",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1969: ΠΑΟ – ΗΡΑΚΛΗΣ 4-1 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/J2oMrgONRTM",
+      "yt_id": "J2oMrgONRTM",
+      "yt_uploaded": "2026-12-07T08:10:28.506079+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgo9-vVhUtU/",
+      "facebook": "https://www.facebook.com/reel/1704301924432942/",
       "errors": []
     }
   ],
