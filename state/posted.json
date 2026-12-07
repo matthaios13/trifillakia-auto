@@ -253,7 +253,8 @@
     "1pByisiSxCc",
     "ktZhgLgT5b8",
     "Anagwg5Jaog",
-    "pyglnYFvYu4"
+    "pyglnYFvYu4",
+    "l4xGPniqJh0"
   ],
   "log": [
     {
@@ -4244,7 +4245,7 @@
       "youtube": "https://youtube.com/shorts/cMoMGvXL-1U",
       "yt_id": "cMoMGvXL-1U",
       "yt_uploaded": "2026-12-07T07:30:41.123404+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-XHeexrkqeGI-2",
@@ -4257,6 +4258,21 @@
       "yt_id": "ALIDKOswVbk",
       "yt_uploaded": "2026-12-07T07:41:12.336900+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-07 10:00",
+      "source_id": "l4xGPniqJh0",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1963/64",
+      "title": "🔥 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/GlIE4jfNKaI",
+      "yt_id": "GlIE4jfNKaI",
+      "yt_uploaded": "2026-12-07T08:00:37.580292+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgo82t_h8bB/",
+      "facebook": "https://www.facebook.com/reel/29976743342014666/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
