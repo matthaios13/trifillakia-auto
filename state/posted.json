@@ -259,7 +259,8 @@
     "fVMqlDFADzo",
     "mebFy8nC7b0",
     "6bTBbJkrhPU",
-    "bMXLxWiQkzQ"
+    "bMXLxWiQkzQ",
+    "XrQ1S99IQe4"
   ],
   "log": [
     {
@@ -4349,9 +4350,24 @@
       "youtube": "https://youtube.com/shorts/7jlCh1rx47g",
       "yt_id": "7jlCh1rx47g",
       "yt_uploaded": "2026-12-07T17:00:22.620431+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgp6n_AJ2oG/",
       "facebook": "https://www.facebook.com/reel/1860388881781565/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 21:30",
+      "source_id": "XrQ1S99IQe4",
+      "source_title": "1975-76 ΣΠΟΡΤΙΓΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 45-65",
+      "title": "ΣΑΡΩΣΕ ΤΟ ΤΡΙΦΥΛΛΙ! 🔥 ΣΠΟΡΤΙΓΚ – ΠΑΟ 45-65 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/izZxxFvUANk",
+      "yt_id": "izZxxFvUANk",
+      "yt_uploaded": "2026-12-07T19:34:50.355869+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgqMTPCNWzo/",
+      "facebook": "https://www.facebook.com/reel/1205895665305272/",
       "errors": []
     }
   ],
