@@ -4409,7 +4409,7 @@
       "youtube": "https://youtube.com/shorts/_Q8rPNGkRKg",
       "yt_id": "_Q8rPNGkRKg",
       "yt_uploaded": "2026-12-08T08:00:25.934213+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "errors": [
         "Instagram: Instagram processing error: {'id': '18477606907190860', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
         "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 429 [Raindrop] Ratelimit by OnRequestRateLimitFilter, on_request_ratelimiter_handle_global_default_hostname_policy\"}}"
