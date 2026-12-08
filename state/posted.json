@@ -262,7 +262,8 @@
     "bMXLxWiQkzQ",
     "XrQ1S99IQe4",
     "vI2x62RRNxs",
-    "NmRU3OuRB7A"
+    "NmRU3OuRB7A",
+    "v_ys-0d8eoc"
   ],
   "log": [
     {
@@ -4425,7 +4426,22 @@
       "youtube": "https://youtube.com/shorts/O-z07t7XXI4",
       "yt_id": "O-z07t7XXI4",
       "yt_uploaded": "2026-12-08T09:07:29.721235+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-08 12:30",
+      "source_id": "v_ys-0d8eoc",
+      "source_title": "2005-06 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 90-71",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 90-71 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/AYhtfQYo02Q",
+      "yt_id": "AYhtfQYo02Q",
+      "yt_uploaded": "2026-12-08T10:30:30.214940+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgryzTYACjc/",
+      "facebook": "https://www.facebook.com/reel/2080217549349628/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
