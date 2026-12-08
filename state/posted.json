@@ -264,7 +264,8 @@
     "vI2x62RRNxs",
     "NmRU3OuRB7A",
     "v_ys-0d8eoc",
-    "Pp2RzEqwbQE"
+    "Pp2RzEqwbQE",
+    "eExQ4gTl9rY"
   ],
   "log": [
     {
@@ -4454,9 +4455,24 @@
       "youtube": "https://youtube.com/shorts/8ejnbYQhllw",
       "yt_id": "8ejnbYQhllw",
       "yt_uploaded": "2026-12-08T12:00:27.173957+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgr9H56BzC_/",
       "facebook": "https://www.facebook.com/reel/1779553057069152/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-08 17:00",
+      "source_id": "eExQ4gTl9rY",
+      "source_title": "2002-03 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΡΗΣ Θ.  81-76 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟ ΚΥΠΕΛΛΟ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 🏆 ΠΑΟ – ΑΡΗΣ 81-76 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZZgTRE_p2dk",
+      "yt_id": "ZZgTRE_p2dk",
+      "yt_uploaded": "2026-12-08T15:00:30.768478+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgsRy1Rh_Ot/",
+      "facebook": "https://www.facebook.com/reel/1856007362299432/",
       "errors": []
     }
   ],
