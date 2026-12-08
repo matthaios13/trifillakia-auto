@@ -4414,6 +4414,18 @@
         "Instagram: Instagram processing error: {'id': '18477606907190860', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
         "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 429 [Raindrop] Ratelimit by OnRequestRateLimitFilter, on_request_ratelimiter_handle_global_default_hostname_policy\"}}"
       ]
+    },
+    {
+      "slot": "show trif-XHeexrkqeGI-3",
+      "kind": "show_short",
+      "source_id": "show:trif-XHeexrkqeGI-3",
+      "source_title": "PITCH TALK",
+      "title": "Ο Κάντρης και όποιος φοράει το σήμα | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/O-z07t7XXI4",
+      "yt_id": "O-z07t7XXI4",
+      "yt_uploaded": "2026-12-08T09:07:29.721235+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
