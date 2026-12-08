@@ -261,7 +261,8 @@
     "6bTBbJkrhPU",
     "bMXLxWiQkzQ",
     "XrQ1S99IQe4",
-    "vI2x62RRNxs"
+    "vI2x62RRNxs",
+    "NmRU3OuRB7A"
   ],
   "log": [
     {
@@ -4381,7 +4382,7 @@
       "youtube": "https://youtube.com/shorts/h4qD6QtzKsw",
       "yt_id": "h4qD6QtzKsw",
       "yt_uploaded": "2026-12-08T06:56:46.234113+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-08 09:00",
@@ -4393,10 +4394,26 @@
       "youtube": "https://youtube.com/shorts/pfoZ0zgBw9k",
       "yt_id": "pfoZ0zgBw9k",
       "yt_uploaded": "2026-12-08T07:00:27.389072+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgraw2_hSL7/",
       "facebook": "https://www.facebook.com/reel/1163401389890815/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-08 10:00",
+      "source_id": "NmRU3OuRB7A",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ – ΔΟΞΑ ΒΥΡΩΝΑ 1989/90",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΔΟΞΑ ΒΥΡΩΝΑ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/_Q8rPNGkRKg",
+      "yt_id": "_Q8rPNGkRKg",
+      "yt_uploaded": "2026-12-08T08:00:25.934213+00:00",
+      "yt_state": "pending",
+      "errors": [
+        "Instagram: Instagram processing error: {'id': '18477606907190860', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
+        "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 429 [Raindrop] Ratelimit by OnRequestRateLimitFilter, on_request_ratelimiter_handle_global_default_hostname_policy\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
