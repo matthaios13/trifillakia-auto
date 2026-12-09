@@ -271,7 +271,8 @@
     "jEGgWRfvEjA",
     "5H9LwE0IMkM",
     "b5NqXHI3du8",
-    "_B79of0JxUo"
+    "_B79of0JxUo",
+    "qZ5KPfNzeH0"
   ],
   "log": [
     {
@@ -4578,9 +4579,24 @@
       "youtube": "https://youtube.com/shorts/JjECtjmnCvk",
       "yt_id": "JjECtjmnCvk",
       "yt_uploaded": "2026-12-09T12:00:44.084510+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dguh8LvAa6u/",
       "facebook": "https://www.facebook.com/reel/2187734925167338/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 17:00",
+      "source_id": "qZ5KPfNzeH0",
+      "source_title": "1967-68 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΣΠΟΡΤΙΓΚ 105-93",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1967! 📼 ΠΑΟ – ΣΠΟΡΤΙΓΚ 105-93 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/DtwsdzqbnAQ",
+      "yt_id": "DtwsdzqbnAQ",
+      "yt_uploaded": "2026-12-09T15:00:29.431553+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgu2hMEBWDP/",
+      "facebook": "https://www.facebook.com/reel/1912819243485303/",
       "errors": []
     }
   ],
