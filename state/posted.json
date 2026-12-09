@@ -270,7 +270,8 @@
     "DQ1EOrvhBEU",
     "jEGgWRfvEjA",
     "5H9LwE0IMkM",
-    "b5NqXHI3du8"
+    "b5NqXHI3du8",
+    "_B79of0JxUo"
   ],
   "log": [
     {
@@ -4562,9 +4563,24 @@
       "youtube": "https://youtube.com/shorts/zjAYtjg0_DE",
       "yt_id": "zjAYtjg0_DE",
       "yt_uploaded": "2026-12-09T10:30:25.342718+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DguXmfszh1j/",
       "facebook": "https://www.facebook.com/reel/1179648754402589/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 14:00",
+      "source_id": "_B79of0JxUo",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΣΕΡΡΑΪΚΟΣ 1987/88",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΣΕΡΡΑΪΚΟΣ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/JjECtjmnCvk",
+      "yt_id": "JjECtjmnCvk",
+      "yt_uploaded": "2026-12-09T12:00:44.084510+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dguh8LvAa6u/",
+      "facebook": "https://www.facebook.com/reel/2187734925167338/",
       "errors": []
     }
   ],
