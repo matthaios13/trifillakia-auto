@@ -269,7 +269,8 @@
     "ZEA3qXojKXc",
     "DQ1EOrvhBEU",
     "jEGgWRfvEjA",
-    "5H9LwE0IMkM"
+    "5H9LwE0IMkM",
+    "b5NqXHI3du8"
   ],
   "log": [
     {
@@ -4546,9 +4547,24 @@
       "youtube": "https://youtube.com/shorts/jqEEUhUhvb8",
       "yt_id": "jqEEUhUhvb8",
       "yt_uploaded": "2026-12-09T08:00:33.176919+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DguGhC8xCVy/",
       "facebook": "https://www.facebook.com/reel/1193902996445461/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 12:30",
+      "source_id": "b5NqXHI3du8",
+      "source_title": "1994-95 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 92-69",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΠΑΟΚ 92-69 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/zjAYtjg0_DE",
+      "yt_id": "zjAYtjg0_DE",
+      "yt_uploaded": "2026-12-09T10:30:25.342718+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DguXmfszh1j/",
+      "facebook": "https://www.facebook.com/reel/1179648754402589/",
       "errors": []
     }
   ],
