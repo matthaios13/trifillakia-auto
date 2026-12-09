@@ -4610,10 +4610,22 @@
       "youtube": "https://youtube.com/shorts/79ZiVQKDZmM",
       "yt_id": "79ZiVQKDZmM",
       "yt_uploaded": "2026-12-09T17:00:35.631463+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgvEPQpxdQE/",
       "facebook": "https://www.facebook.com/reel/1508282985700486/",
       "errors": []
+    },
+    {
+      "slot": "show trif-manual-sofia-20261209-nistrup",
+      "kind": "show_short",
+      "source_id": "show:trif-manual-sofia-20261209-nistrup",
+      "source_title": "13 SHADES OF GREEN",
+      "title": "Νίστρουπ: «Δεν θα παίξουμε αμυντικά» | Αποστολή Φράιμπουργκ #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/NlBLg3zsAp8",
+      "yt_id": "NlBLg3zsAp8",
+      "yt_uploaded": "2026-12-09T19:26:12.512790+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
