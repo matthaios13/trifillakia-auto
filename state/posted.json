@@ -278,7 +278,8 @@
     "bbkOoGLnimM",
     "GRrnTA6cicc",
     "kZKWzdEZhyc",
-    "8rJgJqRuJ2k"
+    "8rJgJqRuJ2k",
+    "Lml95yELOcw"
   ],
   "log": [
     {
@@ -4726,9 +4727,24 @@
       "youtube": "https://youtube.com/shorts/6MwtaKJEdxg",
       "yt_id": "6MwtaKJEdxg",
       "yt_uploaded": "2026-12-10T12:00:32.441881+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgxGwKaMrrh/",
       "facebook": "https://www.facebook.com/reel/2710093342744212/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-10 17:00",
+      "source_id": "Lml95yELOcw",
+      "source_title": "2007-08 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 81-79 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟ ΚΥΠΕΛΛΟ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 🏆 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 81-79 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Vj6FVkgqxq8",
+      "yt_id": "Vj6FVkgqxq8",
+      "yt_uploaded": "2026-12-10T15:00:31.958346+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgxbS46ttXq/",
+      "facebook": "https://www.facebook.com/reel/2151049612437143/",
       "errors": []
     }
   ],
