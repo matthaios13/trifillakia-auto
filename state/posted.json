@@ -4742,10 +4742,22 @@
       "youtube": "https://youtube.com/shorts/Vj6FVkgqxq8",
       "yt_id": "Vj6FVkgqxq8",
       "yt_uploaded": "2026-12-10T15:00:31.958346+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgxbS46ttXq/",
       "facebook": "https://www.facebook.com/reel/2151049612437143/",
       "errors": []
+    },
+    {
+      "slot": "show trif-manual-fans1-20261210",
+      "kind": "show_short",
+      "source_id": "show:trif-manual-fans1-20261210",
+      "source_title": "TRIFILLAKIA",
+      "title": "Ο κόσμος του Παναθηναϊκού έτοιμος για τη Φράιμπουργκ 🍀 #shorts #panathinaikos",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/ygXgbZWhi_o",
+      "yt_id": "ygXgbZWhi_o",
+      "yt_uploaded": "2026-12-10T16:14:20.068950+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
