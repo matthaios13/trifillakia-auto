@@ -4782,7 +4782,7 @@
       "youtube": "https://youtube.com/shorts/K2MRqrl0OvM",
       "yt_id": "K2MRqrl0OvM",
       "yt_uploaded": "2026-12-10T16:42:10.835504+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-10 19:00",
@@ -4794,10 +4794,22 @@
       "youtube": "https://youtube.com/shorts/ghN6slUhfeA",
       "yt_id": "ghN6slUhfeA",
       "yt_uploaded": "2026-12-10T17:00:27.991120+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgxpBQXOpIa/",
       "facebook": "https://www.facebook.com/reel/1917995956282971/",
       "errors": []
+    },
+    {
+      "slot": "show trif-manual-fans3-20261210",
+      "kind": "show_short",
+      "source_id": "show:trif-manual-fans3-20261210",
+      "source_title": "TRIFILLAKIA",
+      "title": "Χόρτο μαγικό και στη Γερμανία 🍀 #shorts #panathinaikos",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/JalLlHpY12Y",
+      "yt_id": "JalLlHpY12Y",
+      "yt_uploaded": "2026-12-10T17:30:35.963914+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
