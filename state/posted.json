@@ -280,7 +280,8 @@
     "kZKWzdEZhyc",
     "8rJgJqRuJ2k",
     "Lml95yELOcw",
-    "vl3TxWolJmY"
+    "vl3TxWolJmY",
+    "tEWmhH8GjnA"
   ],
   "log": [
     {
@@ -4809,7 +4810,22 @@
       "youtube": "https://youtube.com/shorts/JalLlHpY12Y",
       "yt_id": "JalLlHpY12Y",
       "yt_uploaded": "2026-12-10T17:30:35.963914+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-10 21:30",
+      "source_id": "tEWmhH8GjnA",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 55-48",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΠΑΟΚ 55-48 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/P00xCfI3wiY",
+      "yt_id": "P00xCfI3wiY",
+      "yt_uploaded": "2026-12-10T19:30:27.260744+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgx6LzBu3mF/",
+      "facebook": "https://www.facebook.com/reel/1136779868969933/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
