@@ -279,7 +279,8 @@
     "GRrnTA6cicc",
     "kZKWzdEZhyc",
     "8rJgJqRuJ2k",
-    "Lml95yELOcw"
+    "Lml95yELOcw",
+    "vl3TxWolJmY"
   ],
   "log": [
     {
@@ -4757,7 +4758,7 @@
       "youtube": "https://youtube.com/shorts/ygXgbZWhi_o",
       "yt_id": "ygXgbZWhi_o",
       "yt_uploaded": "2026-12-10T16:14:20.068950+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-manual-fans2-20261210",
@@ -4769,7 +4770,7 @@
       "youtube": "https://youtube.com/shorts/Wg9sz-yFCy0",
       "yt_id": "Wg9sz-yFCy0",
       "yt_uploaded": "2026-12-10T16:17:51.090057+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-manual-sofia-fans-20261210",
@@ -4782,6 +4783,21 @@
       "yt_id": "K2MRqrl0OvM",
       "yt_uploaded": "2026-12-10T16:42:10.835504+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-10 19:00",
+      "source_id": "vl3TxWolJmY",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΟΣΕΙΔΩΝ ΝΕΑΣ ΜΗΧΑΝΙΩΝΑΣ 1985/86",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΟΣΕΙΔΩΝ ΝΕΑΣ ΜΗΧΑΝΙΩΝΑΣ 5-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ghN6slUhfeA",
+      "yt_id": "ghN6slUhfeA",
+      "yt_uploaded": "2026-12-10T17:00:27.991120+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgxpBQXOpIa/",
+      "facebook": "https://www.facebook.com/reel/1917995956282971/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
