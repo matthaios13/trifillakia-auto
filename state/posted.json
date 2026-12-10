@@ -4685,6 +4685,18 @@
       "youtube": "https://youtube.com/shorts/lbwNcu2rbFg",
       "yt_id": "lbwNcu2rbFg",
       "yt_uploaded": "2026-12-10T09:21:30.885569+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-TVTo0cAYzjA-2",
+      "kind": "show_short",
+      "source_id": "show:trif-TVTo0cAYzjA-2",
+      "source_title": "ROI MAT SHOW",
+      "title": "Τι παίκτες ψάχνει ο Παναθηναϊκός | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/h1oqjcxTHgw",
+      "yt_id": "h1oqjcxTHgw",
+      "yt_uploaded": "2026-12-10T10:06:52.274253+00:00",
       "yt_state": "pending"
     }
   ],
