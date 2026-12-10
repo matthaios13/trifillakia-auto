@@ -275,7 +275,8 @@
     "qZ5KPfNzeH0",
     "z-vE7LuOG6M",
     "rqDqGBmwNp0",
-    "bbkOoGLnimM"
+    "bbkOoGLnimM",
+    "GRrnTA6cicc"
   ],
   "log": [
     {
@@ -4654,9 +4655,24 @@
       "youtube": "https://youtube.com/shorts/qkuRTyMk8es",
       "yt_id": "qkuRTyMk8es",
       "yt_uploaded": "2026-12-10T07:10:33.941966+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgwlgu3s1os/",
       "facebook": "https://www.facebook.com/reel/1696714648469914/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-10 10:00",
+      "source_id": "GRrnTA6cicc",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΛΑΡΙΣΑ 1981/82",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΛΑΡΙΣΑ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ltngI8vR-sU",
+      "yt_id": "ltngI8vR-sU",
+      "yt_uploaded": "2026-12-10T08:00:38.676784+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgwrPjQzfYJ/",
+      "facebook": "https://www.facebook.com/reel/1743787530449136/",
       "errors": []
     }
   ],
