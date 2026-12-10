@@ -4822,10 +4822,22 @@
       "youtube": "https://youtube.com/shorts/P00xCfI3wiY",
       "yt_id": "P00xCfI3wiY",
       "yt_uploaded": "2026-12-10T19:30:27.260744+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgx6LzBu3mF/",
       "facebook": "https://www.facebook.com/reel/1136779868969933/",
       "errors": []
+    },
+    {
+      "slot": "show trif-TVTo0cAYzjA-3",
+      "kind": "show_short",
+      "source_id": "show:trif-TVTo0cAYzjA-3",
+      "source_title": "ROI MAT SHOW",
+      "title": "Ο Παναθηναϊκός θα χτυπήσει αλύπητα | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/_dtvw_lnMI0",
+      "yt_id": "_dtvw_lnMI0",
+      "yt_uploaded": "2026-12-10T22:47:23.886724+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
