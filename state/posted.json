@@ -283,7 +283,8 @@
     "vl3TxWolJmY",
     "tEWmhH8GjnA",
     "xQAFfvYv_r0",
-    "YPCx89yZEgs"
+    "YPCx89yZEgs",
+    "3tnF2RutwEc"
   ],
   "log": [
     {
@@ -4851,7 +4852,7 @@
       "youtube": "https://youtube.com/shorts/sNgyIb2G84c",
       "yt_id": "sNgyIb2G84c",
       "yt_uploaded": "2026-12-11T08:00:24.250590+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzQArVhKsu/",
       "facebook": "https://www.facebook.com/reel/1670872698013785/",
       "errors": []
@@ -4866,9 +4867,24 @@
       "youtube": "https://youtube.com/shorts/YmeRMnvumlU",
       "yt_id": "YmeRMnvumlU",
       "yt_uploaded": "2026-12-11T08:10:32.613833+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzRKvNM4In/",
       "facebook": "https://www.facebook.com/reel/950546604688750/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 12:30",
+      "source_id": "3tnF2RutwEc",
+      "source_title": "1975-76 ΙΩΝΙΚΟΣ ΝΙΚΑΙΑΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 83-89",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1975! 📼 ΙΩΝΙΚΟΣ ΝΙΚΑΙΑΣ – ΠΑΟ 83-89 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/lFdQ76mSm6U",
+      "yt_id": "lFdQ76mSm6U",
+      "yt_uploaded": "2026-12-11T10:30:26.171614+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgzhLp7qpOF/",
+      "facebook": "https://www.facebook.com/reel/2152521252098085/",
       "errors": []
     }
   ],
