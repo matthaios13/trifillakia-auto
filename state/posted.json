@@ -285,7 +285,8 @@
     "xQAFfvYv_r0",
     "YPCx89yZEgs",
     "3tnF2RutwEc",
-    "FS1TkE20Skg"
+    "FS1TkE20Skg",
+    "ayMhmQvkHAA"
   ],
   "log": [
     {
@@ -4898,9 +4899,24 @@
       "youtube": "https://youtube.com/shorts/ZB0HzINxUvo",
       "yt_id": "ZB0HzINxUvo",
       "yt_uploaded": "2026-12-11T12:00:29.436210+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzrfhTzpWJ/",
       "facebook": "https://www.facebook.com/reel/1440892624466547/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 17:00",
+      "source_id": "ayMhmQvkHAA",
+      "source_title": "1973-74 ΑΡΗΣ Θ.-ΠΑΝΑΘΗΝΑΙΚΟΣ 59-68",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1973! 📼 ΑΡΗΣ – ΠΑΟ 59-68 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/hQ2I9WoUtUA",
+      "yt_id": "hQ2I9WoUtUA",
+      "yt_uploaded": "2026-12-11T15:00:23.677824+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg0AEpPBDnI/",
+      "facebook": "https://www.facebook.com/reel/2075746853018736/",
       "errors": []
     }
   ],
