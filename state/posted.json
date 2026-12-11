@@ -286,7 +286,8 @@
     "YPCx89yZEgs",
     "3tnF2RutwEc",
     "FS1TkE20Skg",
-    "ayMhmQvkHAA"
+    "ayMhmQvkHAA",
+    "NE2k58YWP_Y"
   ],
   "log": [
     {
@@ -4914,9 +4915,24 @@
       "youtube": "https://youtube.com/shorts/hQ2I9WoUtUA",
       "yt_id": "hQ2I9WoUtUA",
       "yt_uploaded": "2026-12-11T15:00:23.677824+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg0AEpPBDnI/",
       "facebook": "https://www.facebook.com/reel/2075746853018736/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 19:00",
+      "source_id": "NE2k58YWP_Y",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΣΠΑΡΤΗ 1994/95",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΣΠΑΡΤΗ 6-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Q1hM3DM7Lxs",
+      "yt_id": "Q1hM3DM7Lxs",
+      "yt_uploaded": "2026-12-11T17:00:31.299627+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg0N0iZhnTt/",
+      "facebook": "https://www.facebook.com/reel/3815320251961371/",
       "errors": []
     }
   ],
