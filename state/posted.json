@@ -284,7 +284,8 @@
     "tEWmhH8GjnA",
     "xQAFfvYv_r0",
     "YPCx89yZEgs",
-    "3tnF2RutwEc"
+    "3tnF2RutwEc",
+    "FS1TkE20Skg"
   ],
   "log": [
     {
@@ -4882,9 +4883,24 @@
       "youtube": "https://youtube.com/shorts/lFdQ76mSm6U",
       "yt_id": "lFdQ76mSm6U",
       "yt_uploaded": "2026-12-11T10:30:26.171614+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzhLp7qpOF/",
       "facebook": "https://www.facebook.com/reel/2152521252098085/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 14:00",
+      "source_id": "FS1TkE20Skg",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2025/26",
+      "title": "🔥 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZB0HzINxUvo",
+      "yt_id": "ZB0HzINxUvo",
+      "yt_uploaded": "2026-12-11T12:00:29.436210+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgzrfhTzpWJ/",
+      "facebook": "https://www.facebook.com/reel/1440892624466547/",
       "errors": []
     }
   ],
