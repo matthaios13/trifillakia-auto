@@ -290,7 +290,8 @@
     "NE2k58YWP_Y",
     "LJ8aHbIDhZg",
     "IBrnZDqK5ao",
-    "ZuQqNYRMpVA"
+    "ZuQqNYRMpVA",
+    "tz6WmqwIYtI"
   ],
   "log": [
     {
@@ -4982,6 +4983,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg10ztyhUl1/",
       "facebook": "https://www.facebook.com/reel/1870309530790142/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 12:30",
+      "source_id": "tz6WmqwIYtI",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 63-55",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΠΑΟΚ 63-55 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/_Uio5geACmA",
+      "yt_id": "_Uio5geACmA",
+      "yt_uploaded": "2026-12-12T10:30:25.355581+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg2GAFxgCG5/",
+      "facebook": "https://www.facebook.com/reel/1799562184441201/",
       "errors": []
     }
   ],
