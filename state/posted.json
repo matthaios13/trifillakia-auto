@@ -291,7 +291,8 @@
     "LJ8aHbIDhZg",
     "IBrnZDqK5ao",
     "ZuQqNYRMpVA",
-    "tz6WmqwIYtI"
+    "tz6WmqwIYtI",
+    "egg-pcP0Q9o"
   ],
   "log": [
     {
@@ -4995,9 +4996,24 @@
       "youtube": "https://youtube.com/shorts/_Uio5geACmA",
       "yt_id": "_Uio5geACmA",
       "yt_uploaded": "2026-12-12T10:30:25.355581+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg2GAFxgCG5/",
       "facebook": "https://www.facebook.com/reel/1799562184441201/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 14:00",
+      "source_id": "egg-pcP0Q9o",
+      "source_title": "ΑΤΡΟΜΗΤΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2021/22",
+      "title": "🔥 ΑΤΡΟΜΗΤΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/EU9jb2_kuxQ",
+      "yt_id": "EU9jb2_kuxQ",
+      "yt_uploaded": "2026-12-12T12:00:22.959154+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg2QRW8Cbq1/",
+      "facebook": "https://www.facebook.com/reel/1472063424426405/",
       "errors": []
     }
   ],
