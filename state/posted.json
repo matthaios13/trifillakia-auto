@@ -293,7 +293,8 @@
     "ZuQqNYRMpVA",
     "tz6WmqwIYtI",
     "egg-pcP0Q9o",
-    "3XOJ9JJqFeQ"
+    "3XOJ9JJqFeQ",
+    "wY3HUP2p-R4"
   ],
   "log": [
     {
@@ -5027,9 +5028,24 @@
       "youtube": "https://youtube.com/shorts/lEI4HWU2BbU",
       "yt_id": "lEI4HWU2BbU",
       "yt_uploaded": "2026-12-12T15:00:31.161940+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg2k5FcKkFZ/",
       "facebook": "https://www.facebook.com/reel/1175110051529941/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 19:00",
+      "source_id": "wY3HUP2p-R4",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΕΘΝΙΚΟΣ 1968/69",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΕΘΝΙΚΟΣ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/mEbdsNLfy5I",
+      "yt_id": "mEbdsNLfy5I",
+      "yt_uploaded": "2026-12-12T17:00:25.006634+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg2ymyiK03Y/",
+      "facebook": "https://www.facebook.com/reel/1554852059797092/",
       "errors": []
     }
   ],
