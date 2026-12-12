@@ -288,7 +288,8 @@
     "FS1TkE20Skg",
     "ayMhmQvkHAA",
     "NE2k58YWP_Y",
-    "LJ8aHbIDhZg"
+    "LJ8aHbIDhZg",
+    "IBrnZDqK5ao"
   ],
   "log": [
     {
@@ -4950,6 +4951,22 @@
       "instagram": "https://www.instagram.com/reel/Dg0e_wtBAAg/",
       "facebook": "https://www.facebook.com/reel/1695427598626496/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-12 09:00",
+      "source_id": "IBrnZDqK5ao",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΕΡΓΟΤΕΛΗΣ 2004/05",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 2004: ΠΑΟ – ΕΡΓΟΤΕΛΗΣ 1-0 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/S8JQJ3dqaNA",
+      "yt_id": "S8JQJ3dqaNA",
+      "yt_uploaded": "2026-12-12T07:00:29.306649+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1725866029128051/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AniOSm4gBZ3xfNO2GNOdL-O\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
