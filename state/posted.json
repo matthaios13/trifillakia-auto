@@ -5123,10 +5123,22 @@
       "youtube": "https://youtube.com/shorts/NymK0fFk3v8",
       "yt_id": "NymK0fFk3v8",
       "yt_uploaded": "2026-12-13T12:00:24.939570+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg41EK4Oyvy/",
       "facebook": "https://www.facebook.com/reel/2109281446446540/",
       "errors": []
+    },
+    {
+      "slot": "show trif-PZSt2viqIlE-1",
+      "kind": "show_short",
+      "source_id": "show:trif-PZSt2viqIlE-1",
+      "source_title": "PITCH TALK",
+      "title": "Ο Μπόγκα είναι ο κορυφαίος αμυντικός! | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/MUj4-ISIrgA",
+      "yt_id": "MUj4-ISIrgA",
+      "yt_uploaded": "2026-12-13T14:09:05.050470+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
