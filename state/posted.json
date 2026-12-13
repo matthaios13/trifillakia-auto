@@ -5151,10 +5151,22 @@
       "youtube": "https://youtube.com/shorts/__zDsRcWlQ0",
       "yt_id": "__zDsRcWlQ0",
       "yt_uploaded": "2026-12-13T15:10:27.404829+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg5K6ejhHQe/",
       "facebook": "https://www.facebook.com/reel/1479396203623222/",
       "errors": []
+    },
+    {
+      "slot": "show trif-PZSt2viqIlE-2",
+      "kind": "show_short",
+      "source_id": "show:trif-PZSt2viqIlE-2",
+      "source_title": "PITCH TALK",
+      "title": "Πώς ο Παναθηναϊκός κούρασε τον Φουρνιέ | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/Jmk9KeqbWi8",
+      "yt_id": "Jmk9KeqbWi8",
+      "yt_uploaded": "2026-12-13T16:26:29.370886+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
