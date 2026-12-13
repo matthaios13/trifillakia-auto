@@ -297,7 +297,8 @@
     "wY3HUP2p-R4",
     "XQv35rECaIs",
     "oLdFG0hUiqg",
-    "dK9IJ_m3BTc"
+    "dK9IJ_m3BTc",
+    "q7br-JG3cr0"
   ],
   "log": [
     {
@@ -5076,7 +5077,7 @@
       "youtube": "https://youtube.com/shorts/n2apVFAJF9E",
       "yt_id": "n2apVFAJF9E",
       "yt_uploaded": "2026-12-13T08:00:30.207130+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg4ZqV8Jh6E/",
       "facebook": "https://www.facebook.com/reel/1185894727213358/",
       "errors": []
@@ -5091,9 +5092,24 @@
       "youtube": "https://youtube.com/shorts/FTKb2fz3rLw",
       "yt_id": "FTKb2fz3rLw",
       "yt_uploaded": "2026-12-13T08:10:22.170381+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg4avVVJWdv/",
       "facebook": "https://www.facebook.com/reel/1190235530114071/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 12:30",
+      "source_id": "q7br-JG3cr0",
+      "source_title": "2004-05 ΠΑΟΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 66-79",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟΚ – ΠΑΟ 66-79 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/t5im-Ju2lTU",
+      "yt_id": "t5im-Ju2lTU",
+      "yt_uploaded": "2026-12-13T10:31:45.180565+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg4q91LhoQH/",
+      "facebook": "https://www.facebook.com/reel/1538614884790471/",
       "errors": []
     }
   ],
