@@ -301,7 +301,8 @@
     "q7br-JG3cr0",
     "MHWopzTMX88",
     "3l65WlhYiv4",
-    "_ZAuyyI5rJg"
+    "_ZAuyyI5rJg",
+    "TU0bVA8bQoc"
   ],
   "log": [
     {
@@ -5179,9 +5180,24 @@
       "youtube": "https://youtube.com/shorts/nwOLOvNniXc",
       "yt_id": "nwOLOvNniXc",
       "yt_uploaded": "2026-12-13T17:00:20.320079+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg5XdDtSnoX/",
       "facebook": "https://www.facebook.com/reel/1824969625452394/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 21:30",
+      "source_id": "TU0bVA8bQoc",
+      "source_title": "1968-69 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 78-68",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΑΕΚ 78-68 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3lz1hGykumY",
+      "yt_id": "3lz1hGykumY",
+      "yt_uploaded": "2026-12-13T19:30:20.701172+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg5ojqchqlF/",
+      "facebook": "https://www.facebook.com/reel/2032254117731189/",
       "errors": []
     }
   ],
