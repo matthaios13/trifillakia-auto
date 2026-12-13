@@ -295,7 +295,8 @@
     "egg-pcP0Q9o",
     "3XOJ9JJqFeQ",
     "wY3HUP2p-R4",
-    "XQv35rECaIs"
+    "XQv35rECaIs",
+    "oLdFG0hUiqg"
   ],
   "log": [
     {
@@ -5062,6 +5063,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg3DxeXzXgP/",
       "facebook": "https://www.facebook.com/reel/1140285355283529/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 10:00",
+      "source_id": "oLdFG0hUiqg",
+      "source_title": "ΚΑΒΑΛΑ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1994/95",
+      "title": "🔥 ΚΑΒΑΛΑ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/n2apVFAJF9E",
+      "yt_id": "n2apVFAJF9E",
+      "yt_uploaded": "2026-12-13T08:00:30.207130+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg4ZqV8Jh6E/",
+      "facebook": "https://www.facebook.com/reel/1185894727213358/",
       "errors": []
     }
   ],
