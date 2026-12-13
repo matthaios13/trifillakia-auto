@@ -300,7 +300,8 @@
     "dK9IJ_m3BTc",
     "q7br-JG3cr0",
     "MHWopzTMX88",
-    "3l65WlhYiv4"
+    "3l65WlhYiv4",
+    "_ZAuyyI5rJg"
   ],
   "log": [
     {
@@ -5166,7 +5167,22 @@
       "youtube": "https://youtube.com/shorts/Jmk9KeqbWi8",
       "yt_id": "Jmk9KeqbWi8",
       "yt_uploaded": "2026-12-13T16:26:29.370886+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-13 19:00",
+      "source_id": "_ZAuyyI5rJg",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΟΚ 2025/26",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 2-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/nwOLOvNniXc",
+      "yt_id": "nwOLOvNniXc",
+      "yt_uploaded": "2026-12-13T17:00:20.320079+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg5XdDtSnoX/",
+      "facebook": "https://www.facebook.com/reel/1824969625452394/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
