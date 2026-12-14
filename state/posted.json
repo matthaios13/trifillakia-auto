@@ -302,7 +302,8 @@
     "MHWopzTMX88",
     "3l65WlhYiv4",
     "_ZAuyyI5rJg",
-    "TU0bVA8bQoc"
+    "TU0bVA8bQoc",
+    "7b1D0NSsvXQ"
   ],
   "log": [
     {
@@ -5198,6 +5199,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg5ojqchqlF/",
       "facebook": "https://www.facebook.com/reel/2032254117731189/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 10:00",
+      "source_id": "7b1D0NSsvXQ",
+      "source_title": "ΠΑΝΙΩΝΙΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1968/69",
+      "title": "🔥 ΠΑΝΙΩΝΙΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-3! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3txdG-qFjBw",
+      "yt_id": "3txdG-qFjBw",
+      "yt_uploaded": "2026-12-14T08:00:32.666237+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg6-aHnh4Ip/",
+      "facebook": "https://www.facebook.com/reel/2116676268983250/",
       "errors": []
     }
   ],
