@@ -303,7 +303,8 @@
     "3l65WlhYiv4",
     "_ZAuyyI5rJg",
     "TU0bVA8bQoc",
-    "7b1D0NSsvXQ"
+    "7b1D0NSsvXQ",
+    "4_2wsp0KEfk"
   ],
   "log": [
     {
@@ -5214,6 +5215,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/Dg6-aHnh4Ip/",
       "facebook": "https://www.facebook.com/reel/2116676268983250/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 09:00",
+      "source_id": "4_2wsp0KEfk",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ ΒΟΛΟΥ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1988/89",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1988: ΟΛΥΜΠΙΑΚΟΣ ΒΟΛΟΥ – ΠΑΟ 1-2 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Ducr0ZVF6nA",
+      "yt_id": "Ducr0ZVF6nA",
+      "yt_uploaded": "2026-12-14T08:10:21.952876+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg6_kuoCKQi/",
+      "facebook": "https://www.facebook.com/reel/29861676566796314/",
       "errors": []
     }
   ],
