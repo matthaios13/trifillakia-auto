@@ -307,7 +307,8 @@
     "4_2wsp0KEfk",
     "QBc1Tvb1-ng",
     "Bt1v-viQgzk",
-    "slhqiAou9TI"
+    "slhqiAou9TI",
+    "TaPrzHlfTIE"
   ],
   "log": [
     {
@@ -5299,9 +5300,24 @@
       "youtube": "https://youtube.com/shorts/HpV-bIk-Kuc",
       "yt_id": "HpV-bIk-Kuc",
       "yt_uploaded": "2026-12-14T15:00:24.749538+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7ufWpz7Dz/",
       "facebook": "https://www.facebook.com/reel/1105526462504584/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 19:00",
+      "source_id": "TaPrzHlfTIE",
+      "source_title": "ΚΙΣΣΑΜΙΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2016/17",
+      "title": "🔥 ΚΙΣΣΑΜΙΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-4! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/V_4gmNi9UqU",
+      "yt_id": "V_4gmNi9UqU",
+      "yt_uploaded": "2026-12-14T17:00:27.988536+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg78T8SK5NN/",
+      "facebook": "https://www.facebook.com/reel/1850160949359283/",
       "errors": []
     }
   ],
