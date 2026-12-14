@@ -5212,7 +5212,7 @@
       "youtube": "https://youtube.com/shorts/3txdG-qFjBw",
       "yt_id": "3txdG-qFjBw",
       "yt_uploaded": "2026-12-14T08:00:32.666237+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg6-aHnh4Ip/",
       "facebook": "https://www.facebook.com/reel/2116676268983250/",
       "errors": []
@@ -5227,10 +5227,22 @@
       "youtube": "https://youtube.com/shorts/Ducr0ZVF6nA",
       "yt_id": "Ducr0ZVF6nA",
       "yt_uploaded": "2026-12-14T08:10:21.952876+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg6_kuoCKQi/",
       "facebook": "https://www.facebook.com/reel/29861676566796314/",
       "errors": []
+    },
+    {
+      "slot": "show trif-PZSt2viqIlE-3",
+      "kind": "show_short",
+      "source_id": "show:trif-PZSt2viqIlE-3",
+      "source_title": "PITCH TALK",
+      "title": "Μπαλάρα στο πρώτο ημίχρονο στη Φρανκφούρτη | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/mHRiqotGiQA",
+      "yt_id": "mHRiqotGiQA",
+      "yt_uploaded": "2026-12-14T09:01:42.576996+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
