@@ -5242,6 +5242,18 @@
       "youtube": "https://youtube.com/shorts/mHRiqotGiQA",
       "yt_id": "mHRiqotGiQA",
       "yt_uploaded": "2026-12-14T09:01:42.576996+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-PZSt2viqIlE-4",
+      "kind": "show_short",
+      "source_id": "show:trif-PZSt2viqIlE-4",
+      "source_title": "PITCH TALK",
+      "title": "Το διπλό στην Τούμπα είναι ψυχολογικό θέμα | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/9u9RYWtg8VY",
+      "yt_id": "9u9RYWtg8VY",
+      "yt_uploaded": "2026-12-14T10:04:28.336574+00:00",
       "yt_state": "pending"
     }
   ],
