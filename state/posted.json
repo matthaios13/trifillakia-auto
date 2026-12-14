@@ -308,7 +308,8 @@
     "QBc1Tvb1-ng",
     "Bt1v-viQgzk",
     "slhqiAou9TI",
-    "TaPrzHlfTIE"
+    "TaPrzHlfTIE",
+    "_QLn5mzRgEM"
   ],
   "log": [
     {
@@ -5315,9 +5316,24 @@
       "youtube": "https://youtube.com/shorts/V_4gmNi9UqU",
       "yt_id": "V_4gmNi9UqU",
       "yt_uploaded": "2026-12-14T17:00:27.988536+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg78T8SK5NN/",
       "facebook": "https://www.facebook.com/reel/1850160949359283/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 21:30",
+      "source_id": "_QLn5mzRgEM",
+      "source_title": "1999-00 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 76-63",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΠΑΟΚ 76-63 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/C52DcbX220c",
+      "yt_id": "C52DcbX220c",
+      "yt_uploaded": "2026-12-14T19:30:24.540776+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg8Na0hSmAH/",
+      "facebook": "https://www.facebook.com/reel/1493555002747022/",
       "errors": []
     }
   ],
