@@ -305,7 +305,8 @@
     "TU0bVA8bQoc",
     "7b1D0NSsvXQ",
     "4_2wsp0KEfk",
-    "QBc1Tvb1-ng"
+    "QBc1Tvb1-ng",
+    "Bt1v-viQgzk"
   ],
   "log": [
     {
@@ -5267,9 +5268,24 @@
       "youtube": "https://youtube.com/shorts/qUBdC5gEC7k",
       "yt_id": "qUBdC5gEC7k",
       "yt_uploaded": "2026-12-14T10:30:24.259644+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7Pj_ni03m/",
       "facebook": "https://www.facebook.com/reel/1092873663804804/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 14:00",
+      "source_id": "Bt1v-viQgzk",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1970/71",
+      "title": "🔥 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/I9v0FiyUDak",
+      "yt_id": "I9v0FiyUDak",
+      "yt_uploaded": "2026-12-14T12:00:27.763167+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7Z3bEhllL/",
+      "facebook": "https://www.facebook.com/reel/4635449340064211/",
       "errors": []
     }
   ],
