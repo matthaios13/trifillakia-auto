@@ -306,7 +306,8 @@
     "7b1D0NSsvXQ",
     "4_2wsp0KEfk",
     "QBc1Tvb1-ng",
-    "Bt1v-viQgzk"
+    "Bt1v-viQgzk",
+    "slhqiAou9TI"
   ],
   "log": [
     {
@@ -5283,9 +5284,24 @@
       "youtube": "https://youtube.com/shorts/I9v0FiyUDak",
       "yt_id": "I9v0FiyUDak",
       "yt_uploaded": "2026-12-14T12:00:27.763167+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7Z3bEhllL/",
       "facebook": "https://www.facebook.com/reel/4635449340064211/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 17:00",
+      "source_id": "slhqiAou9TI",
+      "source_title": "1990-91 ΠΑΓΚΡΑΤΙ-ΠΑΝΑΘΗΝΑΙΚΟΣ 79-105",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΑΓΚΡΑΤΙ – ΠΑΟ 79-105 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/HpV-bIk-Kuc",
+      "yt_id": "HpV-bIk-Kuc",
+      "yt_uploaded": "2026-12-14T15:00:24.749538+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7ufWpz7Dz/",
+      "facebook": "https://www.facebook.com/reel/1105526462504584/",
       "errors": []
     }
   ],
