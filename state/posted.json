@@ -311,7 +311,8 @@
     "TaPrzHlfTIE",
     "_QLn5mzRgEM",
     "K_iRR-n9fIs",
-    "cxZ04JCfo14"
+    "cxZ04JCfo14",
+    "iAIE_tMI8s8"
   ],
   "log": [
     {
@@ -5348,7 +5349,7 @@
       "youtube": "https://youtube.com/shorts/W5Q4f18ILSk",
       "yt_id": "W5Q4f18ILSk",
       "yt_uploaded": "2026-12-15T07:46:06.752571+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-DFjYz2hYHlo-2",
@@ -5360,7 +5361,7 @@
       "youtube": "https://youtube.com/shorts/mDvIwvwp1zw",
       "yt_id": "mDvIwvwp1zw",
       "yt_uploaded": "2026-12-15T07:56:09.746732+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-15 10:00",
@@ -5372,7 +5373,7 @@
       "youtube": "https://youtube.com/shorts/4uqgfdClIjk",
       "yt_id": "4uqgfdClIjk",
       "yt_uploaded": "2026-12-15T08:00:25.726738+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg9jMaqTk8K/",
       "facebook": "https://www.facebook.com/reel/4163698360606211/",
       "errors": []
@@ -5387,9 +5388,24 @@
       "youtube": "https://youtube.com/shorts/w_kxp2TPcvs",
       "yt_id": "w_kxp2TPcvs",
       "yt_uploaded": "2026-12-15T08:10:22.257864+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg9kapbh3jk/",
       "facebook": "https://www.facebook.com/reel/1206395711742231/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 12:30",
+      "source_id": "iAIE_tMI8s8",
+      "source_title": "2010-11 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 101-94",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 101-94 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/LT2GVwMxqeI",
+      "yt_id": "LT2GVwMxqeI",
+      "yt_uploaded": "2026-12-15T10:30:37.435878+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg90cj9O7nz/",
+      "facebook": "https://www.facebook.com/reel/1165329752958964/",
       "errors": []
     }
   ],
