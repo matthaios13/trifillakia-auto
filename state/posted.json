@@ -315,7 +315,8 @@
     "iAIE_tMI8s8",
     "C304_dzQMzE",
     "ECMmH8LCJrY",
-    "p-DJU_YZRfg"
+    "p-DJU_YZRfg",
+    "o6vG09ydlEE"
   ],
   "log": [
     {
@@ -5463,9 +5464,24 @@
       "youtube": "https://youtube.com/shorts/Kov-Svbl2BE",
       "yt_id": "Kov-Svbl2BE",
       "yt_uploaded": "2026-12-15T17:05:34.743174+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg-hlb3BPPQ/",
       "facebook": "https://www.facebook.com/reel/1205888015196905/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 21:30",
+      "source_id": "o6vG09ydlEE",
+      "source_title": "1975-76 ΠΑΝΑΘΗΝΑΙΚΟΣ-AEK 81-77",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΑΕΚ 81-77 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/kZrvQOKE7JA",
+      "yt_id": "kZrvQOKE7JA",
+      "yt_uploaded": "2026-12-15T19:30:21.585210+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-yMIsKhiZ/",
+      "facebook": "https://www.facebook.com/reel/4501421046775498/",
       "errors": []
     }
   ],
