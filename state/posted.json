@@ -5403,10 +5403,22 @@
       "youtube": "https://youtube.com/shorts/LT2GVwMxqeI",
       "yt_id": "LT2GVwMxqeI",
       "yt_uploaded": "2026-12-15T10:30:37.435878+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg90cj9O7nz/",
       "facebook": "https://www.facebook.com/reel/1165329752958964/",
       "errors": []
+    },
+    {
+      "slot": "show taborda-20261215",
+      "kind": "show_short",
+      "source_id": "show:taborda-20261215",
+      "source_title": "Ταμπόρδα",
+      "title": "Τυχαία συνάντηση Ταμπόρδα με οπαδούς του Παναθηναϊκού ☘️ #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/xNGe75L3sbQ",
+      "yt_id": "xNGe75L3sbQ",
+      "yt_uploaded": "2026-12-15T12:00:55.663889+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
