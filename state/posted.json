@@ -313,7 +313,8 @@
     "K_iRR-n9fIs",
     "cxZ04JCfo14",
     "iAIE_tMI8s8",
-    "C304_dzQMzE"
+    "C304_dzQMzE",
+    "ECMmH8LCJrY"
   ],
   "log": [
     {
@@ -5419,7 +5420,7 @@
       "youtube": "https://youtube.com/shorts/xNGe75L3sbQ",
       "yt_id": "xNGe75L3sbQ",
       "yt_uploaded": "2026-12-15T12:00:55.663889+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-15 14:00",
@@ -5431,9 +5432,24 @@
       "youtube": "https://youtube.com/shorts/jL1YbEEGR30",
       "yt_id": "jL1YbEEGR30",
       "yt_uploaded": "2026-12-15T12:10:34.707899+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg9_0cESVgs/",
       "facebook": "https://www.facebook.com/reel/1479608337634943/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 17:00",
+      "source_id": "ECMmH8LCJrY",
+      "source_title": "2000-01 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 83-70",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 83-70 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/kzcJI8f0nW4",
+      "yt_id": "kzcJI8f0nW4",
+      "yt_uploaded": "2026-12-15T15:00:37.795656+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-TSBkJRvv/",
+      "facebook": "https://www.facebook.com/reel/2209765543758643/",
       "errors": []
     }
   ],
