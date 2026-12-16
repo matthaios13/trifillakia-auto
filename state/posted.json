@@ -320,7 +320,8 @@
     "JYcAschCqz4",
     "wObp1Xfw8wQ",
     "ymcQ-CvXPSs",
-    "grMIyB5pXVU"
+    "grMIyB5pXVU",
+    "M5IgFPgsMlk"
   ],
   "log": [
     {
@@ -5568,9 +5569,24 @@
       "youtube": "https://youtube.com/shorts/iJmkKnSukT4",
       "yt_id": "iJmkKnSukT4",
       "yt_uploaded": "2026-12-16T12:00:33.826857+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhAjd_7BR-O/",
       "facebook": "https://www.facebook.com/reel/1156770437203421/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-16 17:00",
+      "source_id": "M5IgFPgsMlk",
+      "source_title": "1969-70 ΟΣΦΠ-ΠΑΝΑΘΗΝΑΙΚΟΣ 59-60",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1969! 📼 ΟΛΥΜΠΙΑΚΟΣ – ΠΑΟ 59-60 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/pXH6y3PzKEE",
+      "yt_id": "pXH6y3PzKEE",
+      "yt_uploaded": "2026-12-16T15:00:25.854839+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhA4JHszLvJ/",
+      "facebook": "https://www.facebook.com/reel/1667473008206675/",
       "errors": []
     }
   ],
