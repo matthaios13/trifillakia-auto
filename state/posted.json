@@ -5496,7 +5496,7 @@
       "youtube": "https://youtube.com/shorts/cxzB8ei0D8E",
       "yt_id": "cxzB8ei0D8E",
       "yt_uploaded": "2026-12-16T08:00:24.947493+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhAH_D5zz8N/",
       "facebook": "https://www.facebook.com/reel/1840550163758224/",
       "errors": []
@@ -5511,11 +5511,23 @@
       "youtube": "https://youtube.com/shorts/z9rlUbMV9iM",
       "yt_id": "z9rlUbMV9iM",
       "yt_uploaded": "2026-12-16T08:10:21.591508+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "facebook": "https://www.facebook.com/reel/3346968269027468/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AOSbs2eafYX2ho2ix21zPee\"}}"
       ]
+    },
+    {
+      "slot": "show trif-DFjYz2hYHlo-3",
+      "kind": "show_short",
+      "source_id": "show:trif-DFjYz2hYHlo-3",
+      "source_title": "ROI MAT SHOW",
+      "title": "39 στους 42 βαθμούς: δίκαια πρώτος | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/cMRtLDaBHx8",
+      "yt_id": "cMRtLDaBHx8",
+      "yt_uploaded": "2026-12-16T09:08:16.797927+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
