@@ -317,7 +317,8 @@
     "ECMmH8LCJrY",
     "p-DJU_YZRfg",
     "o6vG09ydlEE",
-    "JYcAschCqz4"
+    "JYcAschCqz4",
+    "wObp1Xfw8wQ"
   ],
   "log": [
     {
@@ -5499,6 +5500,22 @@
       "instagram": "https://www.instagram.com/reel/DhAH_D5zz8N/",
       "facebook": "https://www.facebook.com/reel/1840550163758224/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-16 09:00",
+      "source_id": "wObp1Xfw8wQ",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΚΑΒΑΛΑ 1973/74",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1973: ΠΑΟ – ΚΑΒΑΛΑ 3-1 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/z9rlUbMV9iM",
+      "yt_id": "z9rlUbMV9iM",
+      "yt_uploaded": "2026-12-16T08:10:21.591508+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/3346968269027468/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AOSbs2eafYX2ho2ix21zPee\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
