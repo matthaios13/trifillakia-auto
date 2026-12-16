@@ -318,7 +318,8 @@
     "p-DJU_YZRfg",
     "o6vG09ydlEE",
     "JYcAschCqz4",
-    "wObp1Xfw8wQ"
+    "wObp1Xfw8wQ",
+    "ymcQ-CvXPSs"
   ],
   "log": [
     {
@@ -5527,7 +5528,7 @@
       "youtube": "https://youtube.com/shorts/cMRtLDaBHx8",
       "yt_id": "cMRtLDaBHx8",
       "yt_uploaded": "2026-12-16T09:08:16.797927+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-DKQmO1s3FUE-1",
@@ -5539,7 +5540,22 @@
       "youtube": "https://youtube.com/shorts/CNyTqM3s1Kg",
       "yt_id": "CNyTqM3s1Kg",
       "yt_uploaded": "2026-12-16T09:18:25.661115+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-16 12:30",
+      "source_id": "ymcQ-CvXPSs",
+      "source_title": "1996-97 ΠΕΙΡΑΙΚΟΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 82-94",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΕΙΡΑΙΚΟΣ – ΠΑΟ 82-94 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/b26V2FCMWIU",
+      "yt_id": "b26V2FCMWIU",
+      "yt_uploaded": "2026-12-16T10:31:36.620170+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhAZSSoBg6r/",
+      "facebook": "https://www.facebook.com/reel/2449151435938256/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
