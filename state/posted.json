@@ -319,7 +319,8 @@
     "o6vG09ydlEE",
     "JYcAschCqz4",
     "wObp1Xfw8wQ",
-    "ymcQ-CvXPSs"
+    "ymcQ-CvXPSs",
+    "grMIyB5pXVU"
   ],
   "log": [
     {
@@ -5552,9 +5553,24 @@
       "youtube": "https://youtube.com/shorts/b26V2FCMWIU",
       "yt_id": "b26V2FCMWIU",
       "yt_uploaded": "2026-12-16T10:31:36.620170+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhAZSSoBg6r/",
       "facebook": "https://www.facebook.com/reel/2449151435938256/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-16 14:00",
+      "source_id": "grMIyB5pXVU",
+      "source_title": "ΠΑΝΑΡΓΕΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1991/92",
+      "title": "🔥 ΠΑΝΑΡΓΕΙΑΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/iJmkKnSukT4",
+      "yt_id": "iJmkKnSukT4",
+      "yt_uploaded": "2026-12-16T12:00:33.826857+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhAjd_7BR-O/",
+      "facebook": "https://www.facebook.com/reel/1156770437203421/",
       "errors": []
     }
   ],
