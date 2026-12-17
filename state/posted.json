@@ -325,7 +325,8 @@
     "Xphsk-9qXcA",
     "YOiGrz6mjCE",
     "I5nPVXlugWQ",
-    "LT8D2GAfFlQ"
+    "LT8D2GAfFlQ",
+    "TBxQRsH4Beg"
   ],
   "log": [
     {
@@ -5672,9 +5673,24 @@
       "youtube": "https://youtube.com/shorts/ojjWvWN40KM",
       "yt_id": "ojjWvWN40KM",
       "yt_uploaded": "2026-12-17T10:45:14.608630+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhC_q7ch7CL/",
       "facebook": "https://www.facebook.com/reel/1831081141534177/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-17 14:00",
+      "source_id": "TBxQRsH4Beg",
+      "source_title": "ΟΦΗ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2025/26",
+      "title": "🔥 ΟΦΗ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/d1XoG9UhxIA",
+      "yt_id": "d1XoG9UhxIA",
+      "yt_uploaded": "2026-12-17T12:00:25.458078+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhDITcWwMBl/",
+      "facebook": "https://www.facebook.com/reel/1205104935805948/",
       "errors": []
     }
   ],
