@@ -326,7 +326,8 @@
     "YOiGrz6mjCE",
     "I5nPVXlugWQ",
     "LT8D2GAfFlQ",
-    "TBxQRsH4Beg"
+    "TBxQRsH4Beg",
+    "VtRSyZJpZ0I"
   ],
   "log": [
     {
@@ -5691,6 +5692,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhDITcWwMBl/",
       "facebook": "https://www.facebook.com/reel/1205104935805948/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-17 17:00",
+      "source_id": "VtRSyZJpZ0I",
+      "source_title": "1968-69 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 70-76",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1968! 📼 ΑΕΚ – ΠΑΟ 70-76 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/A1HfnWp6Dok",
+      "yt_id": "A1HfnWp6Dok",
+      "yt_uploaded": "2026-12-17T15:00:37.818165+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhDc3zKv6_q/",
+      "facebook": "https://www.facebook.com/reel/2691151354690013/",
       "errors": []
     }
   ],
