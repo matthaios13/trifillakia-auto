@@ -335,7 +335,8 @@
     "BUuhxlAoWmA",
     "vQuR5zQ6BDA",
     "cVNzBtKutiY",
-    "bo1hwaPpXHo"
+    "bo1hwaPpXHo",
+    "ulMnhBUfD64"
   ],
   "log": [
     {
@@ -5862,6 +5863,22 @@
       "instagram": "https://www.instagram.com/reel/DhGPYIBBsSq/",
       "facebook": "https://www.facebook.com/reel/1953036009196996/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-18 21:30",
+      "source_id": "ulMnhBUfD64",
+      "source_title": "2004-05 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 95-77",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 95-77 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/WNvCJqhJP34",
+      "yt_id": "WNvCJqhJP34",
+      "yt_uploaded": "2026-12-18T19:30:27.874607+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1403433235048118/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"Ajc0p2dHrIiPSmeBBcayt7U\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
