@@ -332,7 +332,8 @@
     "35G_w8GZkPA",
     "7aZr91YNN3Y",
     "H0-0EUxHflk",
-    "BUuhxlAoWmA"
+    "BUuhxlAoWmA",
+    "vQuR5zQ6BDA"
   ],
   "log": [
     {
@@ -5796,7 +5797,7 @@
       "youtube": "https://youtube.com/shorts/978UI-f_byk",
       "yt_id": "978UI-f_byk",
       "yt_uploaded": "2026-12-18T10:30:31.539129+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhFiwQqhtuq/",
       "facebook": "https://www.facebook.com/reel/1012484451484105/",
       "errors": []
@@ -5811,7 +5812,23 @@
       "youtube": "https://youtube.com/shorts/-LUembf0H-E",
       "yt_id": "-LUembf0H-E",
       "yt_uploaded": "2026-12-18T10:58:36.013240+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-18 14:00",
+      "source_id": "vQuR5zQ6BDA",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΕΘΝΙΚΟΣ 1983/84",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΕΘΝΙΚΟΣ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/0O5rzEDUDK8",
+      "yt_id": "0O5rzEDUDK8",
+      "yt_uploaded": "2026-12-18T12:00:31.328382+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/3664314300411676/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"Ayw4fXbyO4uDnt0O9jmjPoY\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
