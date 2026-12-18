@@ -333,7 +333,8 @@
     "7aZr91YNN3Y",
     "H0-0EUxHflk",
     "BUuhxlAoWmA",
-    "vQuR5zQ6BDA"
+    "vQuR5zQ6BDA",
+    "cVNzBtKutiY"
   ],
   "log": [
     {
@@ -5828,6 +5829,22 @@
       "facebook": "https://www.facebook.com/reel/3664314300411676/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"Ayw4fXbyO4uDnt0O9jmjPoY\"}}"
+      ]
+    },
+    {
+      "slot": "2026-12-18 17:00",
+      "source_id": "cVNzBtKutiY",
+      "source_title": "1984-85 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 106-84",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 106-84 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/PxFHRDPpLdM",
+      "yt_id": "PxFHRDPpLdM",
+      "yt_uploaded": "2026-12-18T15:00:35.308156+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1894834345035960/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AA41evmhx0-PmAPxFtNJVvY\"}}"
       ]
     }
   ],
