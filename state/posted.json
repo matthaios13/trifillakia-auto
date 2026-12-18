@@ -334,7 +334,8 @@
     "H0-0EUxHflk",
     "BUuhxlAoWmA",
     "vQuR5zQ6BDA",
-    "cVNzBtKutiY"
+    "cVNzBtKutiY",
+    "bo1hwaPpXHo"
   ],
   "log": [
     {
@@ -5841,11 +5842,26 @@
       "youtube": "https://youtube.com/shorts/PxFHRDPpLdM",
       "yt_id": "PxFHRDPpLdM",
       "yt_uploaded": "2026-12-18T15:00:35.308156+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "facebook": "https://www.facebook.com/reel/1894834345035960/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AA41evmhx0-PmAPxFtNJVvY\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-18 19:00",
+      "source_id": "bo1hwaPpXHo",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΙΩΝΙΟΣ 1976/77",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΙΩΝΙΟΣ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/unVwki6pV4M",
+      "yt_id": "unVwki6pV4M",
+      "yt_uploaded": "2026-12-18T17:00:29.217052+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhGPYIBBsSq/",
+      "facebook": "https://www.facebook.com/reel/1953036009196996/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
