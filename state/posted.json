@@ -5784,7 +5784,7 @@
       "youtube": "https://youtube.com/shorts/USg-BtJVmE8",
       "yt_id": "USg-BtJVmE8",
       "yt_uploaded": "2026-12-18T10:15:13.103421+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-18 12:30",
@@ -5800,6 +5800,18 @@
       "instagram": "https://www.instagram.com/reel/DhFiwQqhtuq/",
       "facebook": "https://www.facebook.com/reel/1012484451484105/",
       "errors": []
+    },
+    {
+      "slot": "show pelistri-pao-inside-20261218",
+      "kind": "show_short",
+      "source_id": "show:pelistri-pao-inside-20261218",
+      "source_title": "PAO INSIDE",
+      "title": "Πελίστρι: «Το μυαλό μου είναι στον Παναθηναϊκό» ☘️ #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/-LUembf0H-E",
+      "yt_id": "-LUembf0H-E",
+      "yt_uploaded": "2026-12-18T10:58:36.013240+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
