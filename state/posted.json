@@ -5753,7 +5753,7 @@
       "youtube": "https://youtube.com/shorts/GoRVwj7v0fI",
       "yt_id": "GoRVwj7v0fI",
       "yt_uploaded": "2026-12-18T08:00:28.586189+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhFRm7CqzhK/",
       "facebook": "https://www.facebook.com/reel/41574823655449270/",
       "errors": []
@@ -5768,10 +5768,22 @@
       "youtube": "https://youtube.com/shorts/CcsoC3a7vQQ",
       "yt_id": "CcsoC3a7vQQ",
       "yt_uploaded": "2026-12-18T08:10:25.816729+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhFSub6QXNd/",
       "facebook": "https://www.facebook.com/reel/1887828546001218/",
       "errors": []
+    },
+    {
+      "slot": "show palmer-brown-pao-inside-20261218",
+      "kind": "show_short",
+      "source_id": "show:palmer-brown-pao-inside-20261218",
+      "source_title": "PAO INSIDE",
+      "title": "Πάλμερ-Μπράουν: «Δεν φοβηθήκαμε την πρόκληση» ☘️ #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/USg-BtJVmE8",
+      "yt_id": "USg-BtJVmE8",
+      "yt_uploaded": "2026-12-18T10:15:13.103421+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
