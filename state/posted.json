@@ -339,7 +339,8 @@
     "ulMnhBUfD64",
     "Z3o0VZH8k6A",
     "_WHVu2QkvgE",
-    "6nFI4UYMQQU"
+    "6nFI4UYMQQU",
+    "_d8YfVoVQLg"
   ],
   "log": [
     {
@@ -5924,9 +5925,24 @@
       "youtube": "https://youtube.com/shorts/OpXLHbFslQo",
       "yt_id": "OpXLHbFslQo",
       "yt_uploaded": "2026-12-19T10:30:32.792820+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhIHjSoFF2W/",
       "facebook": "https://www.facebook.com/reel/1558443559672083/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-19 14:00",
+      "source_id": "_d8YfVoVQLg",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΤΡΟΜΗΤΟΣ 2014/15",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΤΡΟΜΗΤΟΣ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/0PSf9QX4pug",
+      "yt_id": "0PSf9QX4pug",
+      "yt_uploaded": "2026-12-19T12:00:31.803127+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhIR2TiSt_R/",
+      "facebook": "https://www.facebook.com/reel/1178426181344414/",
       "errors": []
     }
   ],
