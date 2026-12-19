@@ -337,7 +337,8 @@
     "cVNzBtKutiY",
     "bo1hwaPpXHo",
     "ulMnhBUfD64",
-    "Z3o0VZH8k6A"
+    "Z3o0VZH8k6A",
+    "_WHVu2QkvgE"
   ],
   "log": [
     {
@@ -5891,11 +5892,26 @@
       "youtube": "https://youtube.com/shorts/uMqyMNfiFr8",
       "yt_id": "uMqyMNfiFr8",
       "yt_uploaded": "2026-12-19T07:00:31.026930+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "facebook": "https://www.facebook.com/reel/2204854010105561/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AiQMJKp_tnXAGjOvwNCEXOw\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-19 10:00",
+      "source_id": "_WHVu2QkvgE",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΟΚ 1967/68",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Qyq3tH0UIpI",
+      "yt_id": "Qyq3tH0UIpI",
+      "yt_uploaded": "2026-12-19T08:00:24.859792+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhH2cK5RYiP/",
+      "facebook": "https://www.facebook.com/reel/29209074902098026/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
