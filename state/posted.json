@@ -341,7 +341,8 @@
     "_WHVu2QkvgE",
     "6nFI4UYMQQU",
     "_d8YfVoVQLg",
-    "nrNSbLTvpyU"
+    "nrNSbLTvpyU",
+    "IeXH-uzKoO8"
   ],
   "log": [
     {
@@ -5956,9 +5957,24 @@
       "youtube": "https://youtube.com/shorts/mqRtTHZh5Lw",
       "yt_id": "mqRtTHZh5Lw",
       "yt_uploaded": "2026-12-19T15:00:22.649047+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhImiT5hXCt/",
       "facebook": "https://www.facebook.com/reel/1672044674406780/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-19 19:00",
+      "source_id": "IeXH-uzKoO8",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΣΕΡΡΑΪΚΟΣ 2025/26",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΣΕΡΡΑΪΚΟΣ 3-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/-u8YIPjytAs",
+      "yt_id": "-u8YIPjytAs",
+      "yt_uploaded": "2026-12-19T17:00:26.893006+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhI0MdSoTtX/",
+      "facebook": "https://www.facebook.com/reel/1872217967242709/",
       "errors": []
     }
   ],
