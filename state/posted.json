@@ -338,7 +338,8 @@
     "bo1hwaPpXHo",
     "ulMnhBUfD64",
     "Z3o0VZH8k6A",
-    "_WHVu2QkvgE"
+    "_WHVu2QkvgE",
+    "6nFI4UYMQQU"
   ],
   "log": [
     {
@@ -5908,9 +5909,24 @@
       "youtube": "https://youtube.com/shorts/Qyq3tH0UIpI",
       "yt_id": "Qyq3tH0UIpI",
       "yt_uploaded": "2026-12-19T08:00:24.859792+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhH2cK5RYiP/",
       "facebook": "https://www.facebook.com/reel/29209074902098026/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-19 12:30",
+      "source_id": "6nFI4UYMQQU",
+      "source_title": "1974-75 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 79-52",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΗ ΣΕΖΟΝ 1974-75! 📼 ΠΑΟ – ΑΕΚ 79-52 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/OpXLHbFslQo",
+      "yt_id": "OpXLHbFslQo",
+      "yt_uploaded": "2026-12-19T10:30:32.792820+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhIHjSoFF2W/",
+      "facebook": "https://www.facebook.com/reel/1558443559672083/",
       "errors": []
     }
   ],
