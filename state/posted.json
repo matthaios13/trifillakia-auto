@@ -6126,6 +6126,18 @@
       "youtube": "https://youtube.com/shorts/fhbxSJ1frj0",
       "yt_id": "fhbxSJ1frj0",
       "yt_uploaded": "2026-12-20T18:13:48.355158+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-nistrup-oaka-20261220-v2",
+      "kind": "show_short",
+      "source_id": "show:trif-nistrup-oaka-20261220-v2",
+      "source_title": "Trifillakia",
+      "title": "Καθολική αποθέωση για Νίστρουπ στο ΟΑΚΑ! #shorts #PAOFC #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/jphlDfajkTM",
+      "yt_id": "jphlDfajkTM",
+      "yt_uploaded": "2026-12-20T18:52:52.170363+00:00",
       "yt_state": "pending"
     }
   ],
