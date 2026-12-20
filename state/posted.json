@@ -344,7 +344,8 @@
     "nrNSbLTvpyU",
     "IeXH-uzKoO8",
     "0vFY28kwMx8",
-    "uunNlopoO2U"
+    "uunNlopoO2U",
+    "SvY69rtoHSA"
   ],
   "log": [
     {
@@ -6008,6 +6009,22 @@
       "instagram": "https://www.instagram.com/reel/DhKbNbJl3Ig/",
       "facebook": "https://www.facebook.com/reel/2166937897520960/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-20 09:00",
+      "source_id": "SvY69rtoHSA",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΠΟΛΛΩΝ ΑΘΗΝΩΝ 1998/99",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1998: ΠΑΟ – ΑΠΟΛΛΩΝ ΑΘΗΝΩΝ 5-0 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/LTd0we--dkg",
+      "yt_id": "LTd0we--dkg",
+      "yt_uploaded": "2026-12-20T08:10:31.055681+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1532118375442042/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"Al6kt4iUSTZBimp5Ngf-wrm\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
