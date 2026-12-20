@@ -349,7 +349,8 @@
     "bTxJJFSBKg0",
     "JrPz5oFRkYc",
     "AbqDh7dTuMI",
-    "2WEqHLXuLVw"
+    "2WEqHLXuLVw",
+    "mqlxVCCjj6Y"
   ],
   "log": [
     {
@@ -6151,6 +6152,22 @@
       "yt_id": "5tRiOK0Uwjo",
       "yt_uploaded": "2026-12-20T19:26:06.888425+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-20 21:30",
+      "source_id": "mqlxVCCjj6Y",
+      "source_title": "2004-05 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 75-58",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΠΑΟΚ 75-58 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/cj0-ixyrzZY",
+      "yt_id": "cj0-ixyrzZY",
+      "yt_uploaded": "2026-12-20T19:30:47.003102+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/3337031069815848/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AvK6thceeQOQIuMaae-eq5i\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
