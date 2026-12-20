@@ -345,7 +345,8 @@
     "IeXH-uzKoO8",
     "0vFY28kwMx8",
     "uunNlopoO2U",
-    "SvY69rtoHSA"
+    "SvY69rtoHSA",
+    "bTxJJFSBKg0"
   ],
   "log": [
     {
@@ -6036,7 +6037,7 @@
       "youtube": "https://youtube.com/shorts/QouCSymaud4",
       "yt_id": "QouCSymaud4",
       "yt_uploaded": "2026-12-20T10:03:00.830979+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-B8ttTfLpoF0-1",
@@ -6049,6 +6050,22 @@
       "yt_id": "LBO1Wb4D7Xk",
       "yt_uploaded": "2026-12-20T10:25:57.584903+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-20 12:30",
+      "source_id": "bTxJJFSBKg0",
+      "source_title": "1990-91 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 86-87",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΑΕΚ – ΠΑΟ 86-87 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/y_NETJZKpXY",
+      "yt_id": "y_NETJZKpXY",
+      "yt_uploaded": "2026-12-20T10:40:25.327364+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/30115125664841956/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AURKrPkGK7JYnCQHC3dkjOm\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
