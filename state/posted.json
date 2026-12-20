@@ -347,7 +347,8 @@
     "uunNlopoO2U",
     "SvY69rtoHSA",
     "bTxJJFSBKg0",
-    "JrPz5oFRkYc"
+    "JrPz5oFRkYc",
+    "AbqDh7dTuMI"
   ],
   "log": [
     {
@@ -6083,6 +6084,21 @@
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AWK3anqjA01sl1w9bs9CyMU\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-20 17:00",
+      "source_id": "AbqDh7dTuMI",
+      "source_title": "2010-11 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 108-61",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΠΑΟΚ 108-61 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/MyqoIb2H8so",
+      "yt_id": "MyqoIb2H8so",
+      "yt_uploaded": "2026-12-20T15:00:56.051050+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhLLSmvFq19/",
+      "facebook": "https://www.facebook.com/reel/2400251507395533/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
