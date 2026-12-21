@@ -350,7 +350,8 @@
     "JrPz5oFRkYc",
     "AbqDh7dTuMI",
     "2WEqHLXuLVw",
-    "mqlxVCCjj6Y"
+    "mqlxVCCjj6Y",
+    "5me7oEDrdyY"
   ],
   "log": [
     {
@@ -6168,6 +6169,21 @@
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AvK6thceeQOQIuMaae-eq5i\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-21 10:00",
+      "source_id": "5me7oEDrdyY",
+      "source_title": "ΕΟΡΔΑΪΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1988/89",
+      "title": "🔥 ΕΟΡΔΑΪΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-4! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ozYL_movqQY",
+      "yt_id": "ozYL_movqQY",
+      "yt_uploaded": "2026-12-21T08:00:34.198087+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhM__TIIrkX/",
+      "facebook": "https://www.facebook.com/reel/30009068928776917/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
