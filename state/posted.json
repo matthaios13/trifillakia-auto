@@ -6211,7 +6211,7 @@
       "youtube": "https://youtube.com/shorts/UuD37Xin3Dk",
       "yt_id": "UuD37Xin3Dk",
       "yt_uploaded": "2026-12-21T09:12:25.391209+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-UzqFgilJflo-3",
@@ -6223,6 +6223,18 @@
       "youtube": "https://youtube.com/shorts/P0Us6b9CXY8",
       "yt_id": "P0Us6b9CXY8",
       "yt_uploaded": "2026-12-21T09:22:32.340284+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-B8ttTfLpoF0-h1",
+      "kind": "show_short",
+      "source_id": "show:trif-B8ttTfLpoF0-h1",
+      "source_title": "PAO INSIDE",
+      "title": "Το μήνυμα του Παναθηναϊκού σε Ελλάδα και Ευρώπη και ο δρόμος στο Conference League | PAO INSIDE",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/gFInDNb-Duk",
+      "yt_id": "gFInDNb-Duk",
+      "yt_uploaded": "2026-12-21T10:19:58.796331+00:00",
       "yt_state": "pending"
     }
   ],
