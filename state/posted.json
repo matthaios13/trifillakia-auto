@@ -6264,10 +6264,22 @@
       "youtube": "https://youtube.com/shorts/I6_8ngN4iF0",
       "yt_id": "I6_8ngN4iF0",
       "yt_uploaded": "2026-12-21T12:00:34.071824+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhNbcPJxK3x/",
       "facebook": "https://www.facebook.com/reel/1152478624241895/",
       "errors": []
+    },
+    {
+      "slot": "show trif-angelos-2026-20261221",
+      "kind": "show_short",
+      "source_id": "show:trif-angelos-2026-20261221",
+      "source_title": "PAO INSIDE",
+      "title": "Ο Παναθηναϊκός αποχαιρετά το 2026 στην κορυφή | PAO INSIDE #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/e8dPVvpL4hM",
+      "yt_id": "e8dPVvpL4hM",
+      "yt_uploaded": "2026-12-21T13:58:02.519820+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
