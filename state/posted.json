@@ -353,7 +353,8 @@
     "mqlxVCCjj6Y",
     "5me7oEDrdyY",
     "coWqK2KX-ks",
-    "TtELnxidteA"
+    "TtELnxidteA",
+    "9at8V1wuwps"
   ],
   "log": [
     {
@@ -6236,7 +6237,7 @@
       "youtube": "https://youtube.com/shorts/gFInDNb-Duk",
       "yt_id": "gFInDNb-Duk",
       "yt_uploaded": "2026-12-21T10:19:58.796331+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-21 12:30",
@@ -6248,9 +6249,24 @@
       "youtube": "https://youtube.com/shorts/wjdz0SHPFA8",
       "yt_id": "wjdz0SHPFA8",
       "yt_uploaded": "2026-12-21T10:30:41.437659+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhNRKF2h5-s/",
       "facebook": "https://www.facebook.com/reel/2244390259842888/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-21 14:00",
+      "source_id": "9at8V1wuwps",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ ΛΕΥΚΩΣΙΑΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1971/72",
+      "title": "🔥 ΟΛΥΜΠΙΑΚΟΣ ΛΕΥΚΩΣΙΑΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-3! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/I6_8ngN4iF0",
+      "yt_id": "I6_8ngN4iF0",
+      "yt_uploaded": "2026-12-21T12:00:34.071824+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhNbcPJxK3x/",
+      "facebook": "https://www.facebook.com/reel/1152478624241895/",
       "errors": []
     }
   ],
