@@ -356,7 +356,8 @@
     "TtELnxidteA",
     "9at8V1wuwps",
     "BhuwE-KC1io",
-    "EdJ-x4GlCeg"
+    "EdJ-x4GlCeg",
+    "X4NsR7ol2tM"
   ],
   "log": [
     {
@@ -6309,11 +6310,26 @@
       "youtube": "https://youtube.com/shorts/BvNNz94GBzM",
       "yt_id": "BvNNz94GBzM",
       "yt_uploaded": "2026-12-21T17:00:56.012113+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "facebook": "https://www.facebook.com/reel/1851019539560982/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"ADM2CswZl06Vq5hNyPKn0DQ\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-21 21:30",
+      "source_id": "X4NsR7ol2tM",
+      "source_title": "2006-07 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 86-85",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 86-85 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/DxuT-RIKsac",
+      "yt_id": "DxuT-RIKsac",
+      "yt_uploaded": "2026-12-21T19:30:33.353467+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhOPBVKCEkj/",
+      "facebook": "https://www.facebook.com/reel/1883726915874928/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
