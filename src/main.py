@@ -156,14 +156,14 @@ def show_short(cfg, state, item_id):
     base = f"https://raw.githubusercontent.com/{repo}/shows/{item_id}"
     meta = requests.get(base + ".json", timeout=60).json()
     path = Path(tempfile.mkdtemp()) / f"{item_id}.mp4"
-    with requests.get(base + ".mp4", stream=True, timeout=300) as r:
+    with requests.get(meta.get("video_url") or base + ".mp4", stream=True, timeout=1800, allow_redirects=True) as r:
         r.raise_for_status()
         with open(path, "wb") as f:
             for chunk in r.iter_content(1 << 20):
                 f.write(chunk)
     pub = cfg["publish"]
     yt_id = publish.youtube_upload(path, meta["youtube_title"], meta["description"], privacy="private",
-                                   paid_promotion=bool(meta.get("sponsor", True)))
+                                   paid_promotion=bool(meta.get("sponsor", True)), tags=meta.get("tags"))
     state["log"].append({"slot": f"show {item_id}", "kind": "show_short", "source_id": f"show:{item_id}",
                          "source_title": meta.get("show", ""), "title": meta["youtube_title"], "ok": False,
                          "youtube": f"https://youtube.com/shorts/{yt_id}", "yt_id": yt_id,

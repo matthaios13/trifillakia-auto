@@ -36,14 +36,14 @@ def youtube_channel():
     return items[0]["snippet"]["title"] if items else None
 
 
-def youtube_upload(video_path, title, description, privacy="private", paid_promotion=True):
+def youtube_upload(video_path, title, description, privacy="private", paid_promotion=True, tags=None):
     """Ανεβάζει το βίντεο (ιδιωτικό) και επιστρέφει το video id."""
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
     yt = _youtube()
     body = {
         "snippet": {"title": title[:100], "description": description[:4900], "categoryId": "17",
-                    "defaultLanguage": "el"},
+                    "defaultLanguage": "el", **({"tags": tags} if tags else {})},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
     }
     parts = ["snippet", "status"]
