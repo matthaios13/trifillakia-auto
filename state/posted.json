@@ -362,7 +362,8 @@
     "59JejM3bO8U",
     "u0lvB3lX5Lg",
     "Owa2dfqrhCs",
-    "CtcdJSPROnM"
+    "CtcdJSPROnM",
+    "4uX1JRK1Yjc"
   ],
   "log": [
     {
@@ -6442,9 +6443,24 @@
       "youtube": "https://youtube.com/shorts/lZULoSSSm18",
       "yt_id": "lZULoSSSm18",
       "yt_uploaded": "2026-12-22T15:00:33.991170+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhQU1h0OnJx/",
       "facebook": "https://www.facebook.com/reel/2079236193463205/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-22 19:00",
+      "source_id": "4uX1JRK1Yjc",
+      "source_title": "ΒΟΛΟΣ Ν.Π.Σ. - ΠΑΝΑΘΗΝΑΪΚΟΣ 2022/23",
+      "title": "🔥 ΒΟΛΟΣ Ν.Π.Σ. – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Lrw8G4iXeTs",
+      "yt_id": "Lrw8G4iXeTs",
+      "yt_uploaded": "2026-12-22T17:00:41.264386+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhQilSzwihh/",
+      "facebook": "https://www.facebook.com/reel/1734517768087554/",
       "errors": []
     }
   ],
