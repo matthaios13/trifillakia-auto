@@ -367,7 +367,8 @@
     "wf6yAcSWyzI",
     "rQRKwOXDZVQ",
     "no1pz91CePg",
-    "9rqNiakrxS0"
+    "9rqNiakrxS0",
+    "FoM1KoHxGZA"
   ],
   "log": [
     {
@@ -6546,9 +6547,24 @@
       "youtube": "https://youtube.com/shorts/QaWik_ZOt2Y",
       "yt_id": "QaWik_ZOt2Y",
       "yt_uploaded": "2026-12-23T10:30:47.408879+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSawfOBZu8/",
       "facebook": "https://www.facebook.com/reel/2081608329065544/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 14:00",
+      "source_id": "FoM1KoHxGZA",
+      "source_title": "ΑΕΚ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1972/73",
+      "title": "🔥 ΑΕΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ilv2RUkLrpc",
+      "yt_id": "ilv2RUkLrpc",
+      "yt_uploaded": "2026-12-23T12:00:27.347931+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSlBR2y_27/",
+      "facebook": "https://www.facebook.com/reel/1809070376850835/",
       "errors": []
     }
   ],
