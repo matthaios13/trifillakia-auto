@@ -370,7 +370,8 @@
     "9rqNiakrxS0",
     "FoM1KoHxGZA",
     "6uR8BOgBIgk",
-    "PauQ35ROiaw"
+    "PauQ35ROiaw",
+    "pb5frcQixPk"
   ],
   "log": [
     {
@@ -6597,6 +6598,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhTHW7lh50X/",
       "facebook": "https://www.facebook.com/reel/2284751105419916/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 21:30",
+      "source_id": "pb5frcQixPk",
+      "source_title": "1998-99 AEK-ΠΑΝΑΘΗΝΑΙΚΟΣ 54-61",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΑΕΚ – ΠΑΟ 54-61 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/pxteFD6SG78",
+      "yt_id": "pxteFD6SG78",
+      "yt_uploaded": "2026-12-23T19:30:30.760603+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhTYhjyzcgb/",
+      "facebook": "https://www.facebook.com/reel/1883597922646295/",
       "errors": []
     }
   ],
