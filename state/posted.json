@@ -365,7 +365,8 @@
     "CtcdJSPROnM",
     "4uX1JRK1Yjc",
     "wf6yAcSWyzI",
-    "rQRKwOXDZVQ"
+    "rQRKwOXDZVQ",
+    "no1pz91CePg"
   ],
   "log": [
     {
@@ -6490,7 +6491,7 @@
       "youtube": "https://youtube.com/shorts/IcziCAcM1yU",
       "yt_id": "IcziCAcM1yU",
       "yt_uploaded": "2026-12-23T07:41:36.209011+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-B8ttTfLpoF0-2",
@@ -6517,6 +6518,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/DhSJrBrhWjm/",
       "facebook": "https://www.facebook.com/reel/1498096452411396/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 09:00",
+      "source_id": "no1pz91CePg",
+      "source_title": "ΗΛΥΣΙΑΚΟΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 1981/82",
+      "title": "ΣΑΝ ΣΗΜΕΡΑ 1981: ΗΛΥΣΙΑΚΟΣ – ΠΑΟ 0-2 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/5bM-Qi_MxTE",
+      "yt_id": "5bM-Qi_MxTE",
+      "yt_uploaded": "2026-12-23T08:11:48.572240+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSK6Vhtgd_/",
+      "facebook": "https://www.facebook.com/reel/3249129821948970/",
       "errors": []
     }
   ],
