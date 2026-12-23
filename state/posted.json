@@ -369,7 +369,8 @@
     "no1pz91CePg",
     "9rqNiakrxS0",
     "FoM1KoHxGZA",
-    "6uR8BOgBIgk"
+    "6uR8BOgBIgk",
+    "PauQ35ROiaw"
   ],
   "log": [
     {
@@ -6578,9 +6579,24 @@
       "youtube": "https://youtube.com/shorts/-HHvBrph96s",
       "yt_id": "-HHvBrph96s",
       "yt_uploaded": "2026-12-23T15:00:44.046432+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhS5pmDPfvf/",
       "facebook": "https://www.facebook.com/reel/1069841282815951/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 19:00",
+      "source_id": "PauQ35ROiaw",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΑΧΑΪΚΗ 2019/20",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΑΧΑΪΚΗ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Yn7lXC0O0GM",
+      "yt_id": "Yn7lXC0O0GM",
+      "yt_uploaded": "2026-12-23T17:00:31.481097+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhTHW7lh50X/",
+      "facebook": "https://www.facebook.com/reel/2284751105419916/",
       "errors": []
     }
   ],
