@@ -366,7 +366,8 @@
     "4uX1JRK1Yjc",
     "wf6yAcSWyzI",
     "rQRKwOXDZVQ",
-    "no1pz91CePg"
+    "no1pz91CePg",
+    "9rqNiakrxS0"
   ],
   "log": [
     {
@@ -6503,7 +6504,7 @@
       "youtube": "https://youtube.com/shorts/h4n5tYMKfP8",
       "yt_id": "h4n5tYMKfP8",
       "yt_uploaded": "2026-12-23T07:51:26.680964+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-23 10:00",
@@ -6515,7 +6516,7 @@
       "youtube": "https://youtube.com/shorts/uzybr69KTts",
       "yt_id": "uzybr69KTts",
       "yt_uploaded": "2026-12-23T08:00:30.843280+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSJrBrhWjm/",
       "facebook": "https://www.facebook.com/reel/1498096452411396/",
       "errors": []
@@ -6530,9 +6531,24 @@
       "youtube": "https://youtube.com/shorts/5bM-Qi_MxTE",
       "yt_id": "5bM-Qi_MxTE",
       "yt_uploaded": "2026-12-23T08:11:48.572240+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSK6Vhtgd_/",
       "facebook": "https://www.facebook.com/reel/3249129821948970/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 12:30",
+      "source_id": "9rqNiakrxS0",
+      "source_title": "1992-93 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 68-57",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΠΑΟΚ 68-57 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/QaWik_ZOt2Y",
+      "yt_id": "QaWik_ZOt2Y",
+      "yt_uploaded": "2026-12-23T10:30:47.408879+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSawfOBZu8/",
+      "facebook": "https://www.facebook.com/reel/2081608329065544/",
       "errors": []
     }
   ],
