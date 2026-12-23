@@ -368,7 +368,8 @@
     "rQRKwOXDZVQ",
     "no1pz91CePg",
     "9rqNiakrxS0",
-    "FoM1KoHxGZA"
+    "FoM1KoHxGZA",
+    "6uR8BOgBIgk"
   ],
   "log": [
     {
@@ -6565,6 +6566,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSlBR2y_27/",
       "facebook": "https://www.facebook.com/reel/1809070376850835/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 17:00",
+      "source_id": "6uR8BOgBIgk",
+      "source_title": "2008-09 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 107-97",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΠΑΟΚ 107-97 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/-HHvBrph96s",
+      "yt_id": "-HHvBrph96s",
+      "yt_uploaded": "2026-12-23T15:00:44.046432+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhS5pmDPfvf/",
+      "facebook": "https://www.facebook.com/reel/1069841282815951/",
       "errors": []
     }
   ],
