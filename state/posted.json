@@ -371,7 +371,8 @@
     "FoM1KoHxGZA",
     "6uR8BOgBIgk",
     "PauQ35ROiaw",
-    "pb5frcQixPk"
+    "pb5frcQixPk",
+    "YCELI02Iwcg"
   ],
   "log": [
     {
@@ -6625,7 +6626,22 @@
       "youtube": "https://youtube.com/shorts/QWzKZeSRT3M",
       "yt_id": "QWzKZeSRT3M",
       "yt_uploaded": "2026-12-24T07:12:09.542718+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-24 10:00",
+      "source_id": "YCELI02Iwcg",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΚΗΦΙΣΙΑ 2025/26",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΚΗΦΙΣΙΑ 3-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/bIoRp6ekUqg",
+      "yt_id": "bIoRp6ekUqg",
+      "yt_uploaded": "2026-12-24T08:00:36.039683+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhUuXVku_qm/",
+      "facebook": "https://www.facebook.com/reel/1865887994450115/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
