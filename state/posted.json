@@ -6638,10 +6638,22 @@
       "youtube": "https://youtube.com/shorts/bIoRp6ekUqg",
       "yt_id": "bIoRp6ekUqg",
       "yt_uploaded": "2026-12-24T08:00:36.039683+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhUuXVku_qm/",
       "facebook": "https://www.facebook.com/reel/1865887994450115/",
       "errors": []
+    },
+    {
+      "slot": "show trif-B8ttTfLpoF0-3",
+      "kind": "show_short",
+      "source_id": "show:trif-B8ttTfLpoF0-3",
+      "source_title": "PAO INSIDE",
+      "title": "Θα είναι το μεγαλύτερο σκάνδαλο! | PAO INSIDE #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/bHnQJFQxG-g",
+      "yt_id": "bHnQJFQxG-g",
+      "yt_uploaded": "2026-12-24T09:06:10.005002+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
