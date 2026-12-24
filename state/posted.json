@@ -376,7 +376,8 @@
     "OR0sap8Y1_8",
     "ZsS32T8UA8E",
     "slEUF8GmsIc",
-    "WYq0WPAv4O0"
+    "WYq0WPAv4O0",
+    "cm-LwPQMgSc"
   ],
   "log": [
     {
@@ -6714,9 +6715,24 @@
       "youtube": "https://youtube.com/shorts/YVNNMmgTZQE",
       "yt_id": "YVNNMmgTZQE",
       "yt_uploaded": "2026-12-24T17:00:30.230856+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhVsJp3h1bJ/",
       "facebook": "https://www.facebook.com/reel/1949154723180074/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-24 21:30",
+      "source_id": "cm-LwPQMgSc",
+      "source_title": "2008-09 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 86-69",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 86-69 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/gTkxaXw8t34",
+      "yt_id": "gTkxaXw8t34",
+      "yt_uploaded": "2026-12-24T19:30:36.189901+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhV9U_fBTma/",
+      "facebook": "https://www.facebook.com/reel/4500310313568110/",
       "errors": []
     }
   ],
