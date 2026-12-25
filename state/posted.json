@@ -6806,10 +6806,22 @@
       "youtube": "https://youtube.com/shorts/LDI_DJIOxNQ",
       "yt_id": "LDI_DJIOxNQ",
       "yt_uploaded": "2026-12-25T12:00:26.312779+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhXumxyMdJ_/",
       "facebook": "https://www.facebook.com/reel/28855763320764410/",
       "errors": []
+    },
+    {
+      "slot": "show trif-jqgUx3DD4-8-1",
+      "kind": "show_short",
+      "source_id": "show:trif-jqgUx3DD4-8-1",
+      "source_title": "ROI MAT SHOW",
+      "title": "Πρωτάθλημα με ισοπαλίες στα play-off; | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/RCo3U8duLFY",
+      "yt_id": "RCo3U8duLFY",
+      "yt_uploaded": "2026-12-25T13:28:10.312591+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
