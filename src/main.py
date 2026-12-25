@@ -144,6 +144,22 @@ def youtube_repost(cfg, state, item_id):
     print(f"YouTube (ιδιωτικό): {entry['youtube']}  ← {meta['source_title']}")
 
 
+def facebook_repost(cfg, state, item_id):
+    """Ξαναδοκιμάζει ΜΟΝΟ το Facebook για βίντεο που βγήκε αλλού αλλά απέτυχε εκεί."""
+    import brand
+    import publish
+    entry = next((e for e in reversed(state["log"]) if e.get("source_id") == item_id and e.get("ok")), None)
+    if not entry:
+        sys.exit(f"Δεν βρέθηκε ανάρτηση για {item_id}")
+    if entry.get("facebook"):
+        sys.exit(f"Έχει ήδη ανέβει στο Facebook: {entry['facebook']}")
+    meta = json.loads(from_queue_history(item_id, ".json"))
+    text = f"{brand.title(cfg, meta['youtube_title'].replace(' #shorts', ''))}\n\n{meta['full_description']}"
+    entry["facebook"] = publish.facebook_reel_upload(public_url(item_id), text)
+    entry["errors"] = [e for e in entry.get("errors", []) if not e.startswith("Facebook:")]
+    print("Facebook:", entry["facebook"])
+
+
 def show_short(cfg, state, item_id):
     """Short από εκπομπή (shorts-tool στο Mac): το mp4+json είναι στο branch «shows».
     Ανεβαίνει ιδιωτικό και γίνεται δημόσιο από τον έλεγχο YouTube (όπως τα ρετρό)."""
@@ -315,6 +331,7 @@ def main():
     ap.add_argument("--review", action="store_true")
     ap.add_argument("--youtube-check", action="store_true")
     ap.add_argument("--facebook-check", action="store_true")
+    ap.add_argument("--facebook-repost", metavar="ID", help="ξανά μόνο στο Facebook")
     ap.add_argument("--youtube-repost", metavar="ID", help="ανέβασε στο YouTube ένα βίντεο που έχει ήδη βγει στο Instagram")
     ap.add_argument("--show-short", metavar="ID", help="Short εκπομπής από το branch shows → YouTube")
     ap.add_argument("--review-now", action="store_true", help="έλεγχος YouTube χωρίς αναμονή 30 λεπτών")
@@ -342,6 +359,10 @@ def main():
         return
     if args.show_short:
         show_short(cfg, state, args.show_short)
+        save_state(state)
+        return
+    if args.facebook_repost:
+        facebook_repost(cfg, state, args.facebook_repost)
         save_state(state)
         return
     if args.youtube_repost:
