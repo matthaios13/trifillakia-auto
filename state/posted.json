@@ -379,7 +379,8 @@
     "WYq0WPAv4O0",
     "cm-LwPQMgSc",
     "wHuoQRsLJq4",
-    "wHgejuy25bg"
+    "wHgejuy25bg",
+    "b00ubPbeBrU"
   ],
   "log": [
     {
@@ -6777,6 +6778,21 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhXUTyDqTCT/",
       "facebook": "https://www.facebook.com/reel/1649697862960999/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 12:30",
+      "source_id": "b00ubPbeBrU",
+      "source_title": "2004-05 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 64-70",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΑΕΚ – ΠΑΟ 64-70 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/XP8JV3znqxk",
+      "yt_id": "XP8JV3znqxk",
+      "yt_uploaded": "2026-12-25T10:30:29.425640+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhXkT_NhvY-/",
+      "facebook": "https://www.facebook.com/reel/2271509287130141/",
       "errors": []
     }
   ],
