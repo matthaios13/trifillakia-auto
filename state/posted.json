@@ -378,7 +378,8 @@
     "slEUF8GmsIc",
     "WYq0WPAv4O0",
     "cm-LwPQMgSc",
-    "wHuoQRsLJq4"
+    "wHuoQRsLJq4",
+    "wHgejuy25bg"
   ],
   "log": [
     {
@@ -6746,7 +6747,7 @@
       "youtube": "https://youtube.com/shorts/0cybAzlOmXk",
       "yt_id": "0cybAzlOmXk",
       "yt_uploaded": "2026-12-25T07:41:39.755346+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-25 10:00",
@@ -6761,6 +6762,21 @@
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/DhXTJacs2Bw/",
       "facebook": "https://www.facebook.com/reel/1839544167350924/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 09:00",
+      "source_id": "wHgejuy25bg",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΟΚ 2014/15",
+      "title": "ΣΑΝ ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ 2014: ΠΑΟ – ΑΟΚ 2-0 ☘️ #shorts #panathinaikos",
+      "sport": "sansimera",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/6vlUfpvyv3I",
+      "yt_id": "6vlUfpvyv3I",
+      "yt_uploaded": "2026-12-25T08:10:26.663555+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhXUTyDqTCT/",
+      "facebook": "https://www.facebook.com/reel/1649697862960999/",
       "errors": []
     }
   ],
