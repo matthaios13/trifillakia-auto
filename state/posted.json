@@ -380,7 +380,8 @@
     "cm-LwPQMgSc",
     "wHuoQRsLJq4",
     "wHgejuy25bg",
-    "b00ubPbeBrU"
+    "b00ubPbeBrU",
+    "CbW_NR8Go7A"
   ],
   "log": [
     {
@@ -6790,9 +6791,24 @@
       "youtube": "https://youtube.com/shorts/XP8JV3znqxk",
       "yt_id": "XP8JV3znqxk",
       "yt_uploaded": "2026-12-25T10:30:29.425640+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhXkT_NhvY-/",
       "facebook": "https://www.facebook.com/reel/2271509287130141/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 14:00",
+      "source_id": "CbW_NR8Go7A",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΟΚ 1976/77",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 2-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/LDI_DJIOxNQ",
+      "yt_id": "LDI_DJIOxNQ",
+      "yt_uploaded": "2026-12-25T12:00:26.312779+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhXumxyMdJ_/",
+      "facebook": "https://www.facebook.com/reel/28855763320764410/",
       "errors": []
     }
   ],
