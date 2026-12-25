@@ -6880,9 +6880,8 @@
       "yt_uploaded": "2026-12-25T19:30:31.023174+00:00",
       "yt_state": "pending",
       "instagram": "https://www.instagram.com/reel/DhYiHe9qm2_/",
-      "errors": [
-        "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
-      ]
+      "errors": [],
+      "facebook": "https://www.facebook.com/reel/1938374107328065/"
     }
   ],
   "tt_backlog_done": [
