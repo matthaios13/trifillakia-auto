@@ -388,7 +388,8 @@
     "x5j1ix7laDQ",
     "83ryX9SYCw4",
     "CLaI_gvQxdc",
-    "d5T49XRybcU"
+    "d5T49XRybcU",
+    "tzCPPS24AUU"
   ],
   "log": [
     {
@@ -6978,11 +6979,26 @@
       "youtube": "https://youtube.com/shorts/z56BQXERDRw",
       "yt_id": "z56BQXERDRw",
       "yt_uploaded": "2026-12-26T15:00:27.041913+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhaoAM7zVyc/",
       "errors": [
         "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-26 19:00",
+      "source_id": "tzCPPS24AUU",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΙΩΝΙΟΣ 2015/16",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΙΩΝΙΟΣ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/q7R475UGamo",
+      "yt_id": "q7R475UGamo",
+      "yt_uploaded": "2026-12-26T17:00:30.901096+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dha1vkyhRdW/",
+      "facebook": "https://www.facebook.com/reel/1737297904689554/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
