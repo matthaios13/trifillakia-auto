@@ -387,7 +387,8 @@
     "vqnimBHCM9k",
     "x5j1ix7laDQ",
     "83ryX9SYCw4",
-    "CLaI_gvQxdc"
+    "CLaI_gvQxdc",
+    "d5T49XRybcU"
   ],
   "log": [
     {
@@ -6966,6 +6967,22 @@
       "instagram": "https://www.instagram.com/reel/DhaUCSjT1zX/",
       "facebook": "https://www.facebook.com/reel/4088688154600880/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-26 17:00",
+      "source_id": "d5T49XRybcU",
+      "source_title": "2000-01 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 73-57",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 73-57 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/z56BQXERDRw",
+      "yt_id": "z56BQXERDRw",
+      "yt_uploaded": "2026-12-26T15:00:27.041913+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhaoAM7zVyc/",
+      "errors": [
+        "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
