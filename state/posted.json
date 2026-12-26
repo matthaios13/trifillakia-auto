@@ -386,7 +386,8 @@
     "eAQ2h2PxJzc",
     "vqnimBHCM9k",
     "x5j1ix7laDQ",
-    "83ryX9SYCw4"
+    "83ryX9SYCw4",
+    "CLaI_gvQxdc"
   ],
   "log": [
     {
@@ -6946,9 +6947,24 @@
       "youtube": "https://youtube.com/shorts/iwjMMjuN9qo",
       "yt_id": "iwjMMjuN9qo",
       "yt_uploaded": "2026-12-26T10:30:27.685748+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhaJGoAF-ud/",
       "facebook": "https://www.facebook.com/reel/1453335010215994/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-26 14:00",
+      "source_id": "CLaI_gvQxdc",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΟΛΥΜΠΙΑΚΟΣ 1976/77",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 2-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Cm_5-CJUZ4E",
+      "yt_id": "Cm_5-CJUZ4E",
+      "yt_uploaded": "2026-12-26T12:05:04.085671+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhaUCSjT1zX/",
+      "facebook": "https://www.facebook.com/reel/4088688154600880/",
       "errors": []
     }
   ],
