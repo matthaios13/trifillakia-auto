@@ -385,7 +385,8 @@
     "o91DX9tHeZ4",
     "eAQ2h2PxJzc",
     "vqnimBHCM9k",
-    "x5j1ix7laDQ"
+    "x5j1ix7laDQ",
+    "83ryX9SYCw4"
   ],
   "log": [
     {
@@ -6933,7 +6934,22 @@
       "youtube": "https://youtube.com/shorts/P5DGYYp6bIw",
       "yt_id": "P5DGYYp6bIw",
       "yt_uploaded": "2026-12-26T09:05:17.108149+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-26 12:30",
+      "source_id": "83ryX9SYCw4",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΗΡΑΚΛΗΣ Θ. 83-59",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΗ ΤΗ ΝΙΚΗ; 😍 ΠΑΟ – ΗΡΑΚΛΗΣ 83-59 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/iwjMMjuN9qo",
+      "yt_id": "iwjMMjuN9qo",
+      "yt_uploaded": "2026-12-26T10:30:27.685748+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhaJGoAF-ud/",
+      "facebook": "https://www.facebook.com/reel/1453335010215994/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
