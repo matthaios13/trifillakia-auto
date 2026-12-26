@@ -384,7 +384,8 @@
     "CbW_NR8Go7A",
     "o91DX9tHeZ4",
     "eAQ2h2PxJzc",
-    "vqnimBHCM9k"
+    "vqnimBHCM9k",
+    "x5j1ix7laDQ"
   ],
   "log": [
     {
@@ -6893,7 +6894,7 @@
       "youtube": "https://youtube.com/shorts/8b_tsnT-Cqs",
       "yt_id": "8b_tsnT-Cqs",
       "yt_uploaded": "2026-12-26T07:31:54.948353+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-jqgUx3DD4-8-h2",
@@ -6906,6 +6907,21 @@
       "yt_id": "1cSVQiVTlmA",
       "yt_uploaded": "2026-12-26T07:42:17.987147+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-26 10:00",
+      "source_id": "x5j1ix7laDQ",
+      "source_title": "ΚΑΒΑΛΑ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2025/26",
+      "title": "🔥 ΚΑΒΑΛΑ – ΠΑΝΑΘΗΝΑΪΚΟΣ 1-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/nMxJXaS67FE",
+      "yt_id": "nMxJXaS67FE",
+      "yt_uploaded": "2026-12-26T08:00:43.753978+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhZ3-oXsJTp/",
+      "facebook": "https://www.facebook.com/reel/1202166552561308/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
