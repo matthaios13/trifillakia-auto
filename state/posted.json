@@ -6906,7 +6906,7 @@
       "youtube": "https://youtube.com/shorts/1cSVQiVTlmA",
       "yt_id": "1cSVQiVTlmA",
       "yt_uploaded": "2026-12-26T07:42:17.987147+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-26 10:00",
@@ -6918,10 +6918,22 @@
       "youtube": "https://youtube.com/shorts/nMxJXaS67FE",
       "yt_id": "nMxJXaS67FE",
       "yt_uploaded": "2026-12-26T08:00:43.753978+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhZ3-oXsJTp/",
       "facebook": "https://www.facebook.com/reel/1202166552561308/",
       "errors": []
+    },
+    {
+      "slot": "show trif-jqgUx3DD4-8-3",
+      "kind": "show_short",
+      "source_id": "show:trif-jqgUx3DD4-8-3",
+      "source_title": "ROI MAT SHOW",
+      "title": "Ο Παναθηναϊκός πάει σαν ασανσέρ | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/P5DGYYp6bIw",
+      "yt_id": "P5DGYYp6bIw",
+      "yt_uploaded": "2026-12-26T09:05:17.108149+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
