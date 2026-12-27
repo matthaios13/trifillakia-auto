@@ -7088,10 +7088,22 @@
       "youtube": "https://youtube.com/shorts/3qntzrBNPH4",
       "yt_id": "3qntzrBNPH4",
       "yt_uploaded": "2026-12-27T12:00:50.060060+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhc4PnwB2dT/",
       "facebook": "https://www.facebook.com/reel/1417934923586419/",
       "errors": []
+    },
+    {
+      "slot": "show trif-wQFgLo0SJMQ-1",
+      "kind": "show_short",
+      "source_id": "show:trif-wQFgLo0SJMQ-1",
+      "source_title": "PITCH TALK",
+      "title": "Γιατί δεν βγαίνουν ονόματα στον Παναθηναϊκό | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/wl0PLGf5p_E",
+      "yt_id": "wl0PLGf5p_E",
+      "yt_uploaded": "2026-12-27T13:15:30.925623+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
