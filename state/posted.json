@@ -7152,6 +7152,18 @@
       "instagram": "https://www.instagram.com/reel/Dhdr9fghRUs/",
       "facebook": "https://www.facebook.com/reel/1963743188316513/",
       "errors": []
+    },
+    {
+      "slot": "show kalanta-sifnou-20261227",
+      "kind": "show_short",
+      "source_id": "show:kalanta-sifnou-20261227",
+      "source_title": "Κάλαντα",
+      "title": "Παναθηναϊκά κάλαντα Σίφνου ☘️🎄 #shorts #panathinaikos",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/2875-A3lqsI",
+      "yt_id": "2875-A3lqsI",
+      "yt_uploaded": "2026-12-27T21:01:28.950299+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
