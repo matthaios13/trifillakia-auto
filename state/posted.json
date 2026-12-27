@@ -392,7 +392,8 @@
     "tzCPPS24AUU",
     "9UyKah8RgI0",
     "6eb560FNbpU",
-    "uoPuQSXJozI"
+    "uoPuQSXJozI",
+    "fYTD-sRXlv8"
   ],
   "log": [
     {
@@ -7060,6 +7061,21 @@
       "errors": [
         "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-27 12:30",
+      "source_id": "fYTD-sRXlv8",
+      "source_title": "2009-10 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 73-54",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 73-54 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/IosDQrvF0bo",
+      "yt_id": "IosDQrvF0bo",
+      "yt_uploaded": "2026-12-27T10:30:28.105759+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhct5ssBKaB/",
+      "facebook": "https://www.facebook.com/reel/1721938162869510/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
