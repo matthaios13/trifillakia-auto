@@ -393,7 +393,8 @@
     "9UyKah8RgI0",
     "6eb560FNbpU",
     "uoPuQSXJozI",
-    "fYTD-sRXlv8"
+    "fYTD-sRXlv8",
+    "ZY4Zkwv6LdA"
   ],
   "log": [
     {
@@ -7072,9 +7073,24 @@
       "youtube": "https://youtube.com/shorts/IosDQrvF0bo",
       "yt_id": "IosDQrvF0bo",
       "yt_uploaded": "2026-12-27T10:30:28.105759+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhct5ssBKaB/",
       "facebook": "https://www.facebook.com/reel/1721938162869510/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-27 14:00",
+      "source_id": "ZY4Zkwv6LdA",
+      "source_title": "ΕΡΓΟΤΕΛΗΣ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2013/14",
+      "title": "🔥 ΕΡΓΟΤΕΛΗΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3qntzrBNPH4",
+      "yt_id": "3qntzrBNPH4",
+      "yt_uploaded": "2026-12-27T12:00:50.060060+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhc4PnwB2dT/",
+      "facebook": "https://www.facebook.com/reel/1417934923586419/",
       "errors": []
     }
   ],
