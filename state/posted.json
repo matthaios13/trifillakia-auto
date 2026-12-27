@@ -7055,7 +7055,7 @@
       "youtube": "https://youtube.com/shorts/nxkNwCTVz5k",
       "yt_id": "nxkNwCTVz5k",
       "yt_uploaded": "2026-12-27T08:00:25.835880+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhccvLPhyIW/",
       "errors": [
         "Facebook: upload 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
