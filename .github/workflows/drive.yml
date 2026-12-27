@@ -33,7 +33,11 @@ jobs:
       TIKTOK_PUSH_KEY: ${{ secrets.TIKTOK_PUSH_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
     steps:
+      # Πάντα η τελευταία έκδοση του main: μια εκτέλεση που περίμενε στην ουρά αλλιώς διαβάζει
+      # παλιό state/posted.json (σύγκρουση στο push και διπλή ανάρτηση).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
