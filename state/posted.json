@@ -401,7 +401,8 @@
     "Kyy3xg8quaI",
     "cMQp35JZ6ts",
     "kDxOf1-BACU",
-    "Q-FnmD-Z8Ps"
+    "Q-FnmD-Z8Ps",
+    "1-N9-b9bg_0"
   ],
   "log": [
     {
@@ -7264,6 +7265,22 @@
       "instagram": "https://www.instagram.com/reel/Dhfx8AVPqya/",
       "facebook": "https://www.facebook.com/reel/1918515319588607/",
       "errors": []
+    },
+    {
+      "slot": "2026-12-28 19:00",
+      "source_id": "1-N9-b9bg_0",
+      "source_title": "ΚΟΖΑΝΗ - ΠΑΝΑΘΗΝΑΪΚΟΣ 2010/11",
+      "title": "🔥 ΚΟΖΑΝΗ – ΠΑΝΑΘΗΝΑΪΚΟΣ 0-5! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/M8Zq42BcT4Q",
+      "yt_id": "M8Zq42BcT4Q",
+      "yt_uploaded": "2026-12-28T17:00:31.078905+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/1125552597164988/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"ADMaQMLWpsPw2gDxI6kqLbL\"}}"
+      ]
     }
   ],
   "tt_backlog_done": [
