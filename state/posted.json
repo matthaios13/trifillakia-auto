@@ -7203,6 +7203,18 @@
       "youtube": "https://youtube.com/shorts/XYIuNdbSx20",
       "yt_id": "XYIuNdbSx20",
       "yt_uploaded": "2026-12-28T09:03:57.590623+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-wQFgLo0SJMQ-4",
+      "kind": "show_short",
+      "source_id": "show:trif-wQFgLo0SJMQ-4",
+      "source_title": "PITCH TALK",
+      "title": "Ο Παναθηναϊκός έχει θέμα στο 1 και στο 5 | PITCH TALK #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/tfUf8PHQKnY",
+      "yt_id": "tfUf8PHQKnY",
+      "yt_uploaded": "2026-12-28T10:04:01.277093+00:00",
       "yt_state": "pending"
     }
   ],
