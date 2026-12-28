@@ -402,7 +402,8 @@
     "cMQp35JZ6ts",
     "kDxOf1-BACU",
     "Q-FnmD-Z8Ps",
-    "1-N9-b9bg_0"
+    "1-N9-b9bg_0",
+    "YJFB3pjz9g0"
   ],
   "log": [
     {
@@ -7281,6 +7282,21 @@
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"ADMaQMLWpsPw2gDxI6kqLbL\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-28 21:30",
+      "source_id": "YJFB3pjz9g0",
+      "source_title": "1995-96 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 65-63",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 65-63 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xxvzSBOAnWM",
+      "yt_id": "xxvzSBOAnWM",
+      "yt_uploaded": "2026-12-28T19:30:44.003094+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhgQhpQBZBB/",
+      "facebook": "https://www.facebook.com/reel/1550544780263472/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
