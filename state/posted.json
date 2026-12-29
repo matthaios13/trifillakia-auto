@@ -404,7 +404,8 @@
     "Q-FnmD-Z8Ps",
     "1-N9-b9bg_0",
     "YJFB3pjz9g0",
-    "0BnPOPjnngk"
+    "0BnPOPjnngk",
+    "9_hxVob13YY"
   ],
   "log": [
     {
@@ -7321,7 +7322,7 @@
       "youtube": "https://youtube.com/shorts/riSpPZ1snDY",
       "yt_id": "riSpPZ1snDY",
       "yt_uploaded": "2026-12-29T08:11:25.970974+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-wQFgLo0SJMQ-h1",
@@ -7333,7 +7334,7 @@
       "youtube": "https://youtube.com/shorts/0rptv8oR29w",
       "yt_id": "0rptv8oR29w",
       "yt_uploaded": "2026-12-29T08:21:46.599600+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-29 10:00",
@@ -7345,9 +7346,24 @@
       "youtube": "https://youtube.com/shorts/D-fy5Y3dg64",
       "yt_id": "D-fy5Y3dg64",
       "yt_uploaded": "2026-12-29T08:35:36.382709+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhhqb3yhE-Q/",
       "facebook": "https://www.facebook.com/reel/30236293479390219/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-29 12:30",
+      "source_id": "9_hxVob13YY",
+      "source_title": "1993-94 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 78-59",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΕΙΝΑΙ ΠΡΑΣΙΝΟ! 💚 ΠΑΟ – ΠΑΟΚ 78-59 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/x0askPz8BkI",
+      "yt_id": "x0askPz8BkI",
+      "yt_uploaded": "2026-12-29T10:30:32.876937+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhh3jiyBDQv/",
+      "facebook": "https://www.facebook.com/reel/1173366818940387/",
       "errors": []
     }
   ],
