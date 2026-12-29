@@ -408,7 +408,8 @@
     "9_hxVob13YY",
     "egMLl9NCz5A",
     "ozt_PuvNGEw",
-    "dLuAdbiQ1FI"
+    "dLuAdbiQ1FI",
+    "ivAQZSq2zKI"
   ],
   "log": [
     {
@@ -7409,9 +7410,24 @@
       "youtube": "https://youtube.com/shorts/y9xQ9LCn-WA",
       "yt_id": "y9xQ9LCn-WA",
       "yt_uploaded": "2026-12-29T17:00:25.385470+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhikHd1QFWA/",
       "facebook": "https://www.facebook.com/reel/1695735962199050/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-29 21:30",
+      "source_id": "ivAQZSq2zKI",
+      "source_title": "1993-94 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 91-63",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΑΕΚ 91-63 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZYh9BGXQhpQ",
+      "yt_id": "ZYh9BGXQhpQ",
+      "yt_uploaded": "2026-12-29T19:30:31.783792+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhi1WUCMvB9/",
+      "facebook": "https://www.facebook.com/reel/1079156198542525/",
       "errors": []
     }
   ],
