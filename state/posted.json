@@ -403,7 +403,8 @@
     "kDxOf1-BACU",
     "Q-FnmD-Z8Ps",
     "1-N9-b9bg_0",
-    "YJFB3pjz9g0"
+    "YJFB3pjz9g0",
+    "0BnPOPjnngk"
   ],
   "log": [
     {
@@ -7308,7 +7309,7 @@
       "youtube": "https://youtube.com/shorts/PgMB0Uk9URA",
       "yt_id": "PgMB0Uk9URA",
       "yt_uploaded": "2026-12-29T08:01:21.131530+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-F5_fHe1NO7g-2",
@@ -7333,6 +7334,21 @@
       "yt_id": "0rptv8oR29w",
       "yt_uploaded": "2026-12-29T08:21:46.599600+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-29 10:00",
+      "source_id": "0BnPOPjnngk",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΟΛΥΜΠΙΑΚΟΣ 1971/72",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 3-2! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/D-fy5Y3dg64",
+      "yt_id": "D-fy5Y3dg64",
+      "yt_uploaded": "2026-12-29T08:35:36.382709+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhhqb3yhE-Q/",
+      "facebook": "https://www.facebook.com/reel/30236293479390219/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
