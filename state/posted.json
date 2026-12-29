@@ -406,7 +406,8 @@
     "YJFB3pjz9g0",
     "0BnPOPjnngk",
     "9_hxVob13YY",
-    "egMLl9NCz5A"
+    "egMLl9NCz5A",
+    "ozt_PuvNGEw"
   ],
   "log": [
     {
@@ -7377,9 +7378,24 @@
       "youtube": "https://youtube.com/shorts/QwZeFCw_Xmc",
       "yt_id": "QwZeFCw_Xmc",
       "yt_uploaded": "2026-12-29T12:00:32.894503+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhiBzBixjUQ/",
       "facebook": "https://www.facebook.com/reel/1646291700111574/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-29 17:00",
+      "source_id": "ozt_PuvNGEw",
+      "source_title": "2002-03 ΜΑΚΕΔΟΝΙΚΟΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 72-76",
+      "title": "ΕΤΣΙ ΠΑΙΖΕΙ ΤΟ ΤΡΙΦΥΛΛΙ! ☘️ ΜΑΚΕΔΟΝΙΚΟΣ – ΠΑΟ 72-76 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/oJfy2tTzWog",
+      "yt_id": "oJfy2tTzWog",
+      "yt_uploaded": "2026-12-29T15:00:33.994491+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhiWZ3iidf3/",
+      "facebook": "https://www.facebook.com/reel/1195963206355018/",
       "errors": []
     }
   ],
