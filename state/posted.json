@@ -411,7 +411,8 @@
     "dLuAdbiQ1FI",
     "ivAQZSq2zKI",
     "WgOe7DZR1h8",
-    "t37yt_hhx_s"
+    "t37yt_hhx_s",
+    "Y5g3qG5OT28"
   ],
   "log": [
     {
@@ -7466,7 +7467,7 @@
       "youtube": "https://youtube.com/shorts/yM3ZQuJ8amM",
       "yt_id": "yM3ZQuJ8amM",
       "yt_uploaded": "2026-12-30T10:30:27.365820+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhkcYfZAaR-/",
       "facebook": "https://www.facebook.com/reel/1173161565707217/",
       "errors": []
@@ -7481,9 +7482,24 @@
       "youtube": "https://youtube.com/shorts/VpyVba4nxww",
       "yt_id": "VpyVba4nxww",
       "yt_uploaded": "2026-12-30T10:40:21.952316+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhkda35tM8q/",
       "facebook": "https://www.facebook.com/reel/1672458660991976/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-30 14:00",
+      "source_id": "Y5g3qG5OT28",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΣΤΕΡΑΣ ΤΡΙΠΟΛΗΣ 2025/26",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΣΤΕΡΑΣ ΤΡΙΠΟΛΗΣ 2-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/bRqLNS5SfeY",
+      "yt_id": "bRqLNS5SfeY",
+      "yt_uploaded": "2026-12-30T12:00:40.799272+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhkmpXYqjj3/",
+      "facebook": "https://www.facebook.com/reel/1633085245239381/",
       "errors": []
     }
   ],
