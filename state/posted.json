@@ -417,7 +417,8 @@
     "7U23Y99qJi0",
     "bagnDfKs9hU",
     "_f3Zf1b0Izs",
-    "B54UZ7c0r8U"
+    "B54UZ7c0r8U",
+    "DglaDCALGJQ"
   ],
   "log": [
     {
@@ -7574,7 +7575,7 @@
       "youtube": "https://youtube.com/shorts/4HHUqEhjA6w",
       "yt_id": "4HHUqEhjA6w",
       "yt_uploaded": "2026-12-31T08:00:29.137258+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhmv6fPMClJ/",
       "facebook": "https://www.facebook.com/reel/2623707624786765/",
       "errors": []
@@ -7589,9 +7590,24 @@
       "youtube": "https://youtube.com/shorts/BCRbPam5new",
       "yt_id": "BCRbPam5new",
       "yt_uploaded": "2026-12-31T08:10:26.079664+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhmxDaoNVXC/",
       "facebook": "https://www.facebook.com/reel/1516956070619107/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-31 12:30",
+      "source_id": "DglaDCALGJQ",
+      "source_title": "2010-11 ΜΑΡΟΥΣΙ-ΠΑΝΑΘΗΝΑΙΚΟΣ 57-98",
+      "title": "ΕΤΣΙ ΠΑΙΖΕΙ ΤΟ ΤΡΙΦΥΛΛΙ! ☘️ ΜΑΡΟΥΣΙ – ΠΑΟ 57-98 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/2geDoe5r_o8",
+      "yt_id": "2geDoe5r_o8",
+      "yt_uploaded": "2026-12-31T10:30:21.006751+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhnBEVtBoo3/",
+      "facebook": "https://www.facebook.com/reel/2079189992754675/",
       "errors": []
     }
   ],
