@@ -7621,7 +7621,7 @@
       "youtube": "https://youtube.com/shorts/vLYZYuLubzU",
       "yt_id": "vLYZYuLubzU",
       "yt_uploaded": "2026-12-31T12:00:42.254794+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhnLa7vA7e2/",
       "facebook": "https://www.facebook.com/reel/1905113787491118/",
       "errors": []
@@ -7636,6 +7636,18 @@
       "youtube": "https://youtube.com/shorts/pe8F7gfO_PU",
       "yt_id": "pe8F7gfO_PU",
       "yt_uploaded": "2026-12-31T12:09:29.305836+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show trif-K4jwSOKedqE-2",
+      "kind": "show_short",
+      "source_id": "show:trif-K4jwSOKedqE-2",
+      "source_title": "ROI MAT SHOW",
+      "title": "Γιατί ο Παναθηναϊκός αφήνει τον Τσερνίκοφ | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/Z5oX8uQsZ2I",
+      "yt_id": "Z5oX8uQsZ2I",
+      "yt_uploaded": "2026-12-31T13:04:54.979230+00:00",
       "yt_state": "pending"
     }
   ],
