@@ -415,7 +415,8 @@
     "Y5g3qG5OT28",
     "MSBwaxGQJdM",
     "7U23Y99qJi0",
-    "bagnDfKs9hU"
+    "bagnDfKs9hU",
+    "_f3Zf1b0Izs"
   ],
   "log": [
     {
@@ -7560,7 +7561,22 @@
       "youtube": "https://youtube.com/shorts/R7gOOfxUGZc",
       "yt_id": "R7gOOfxUGZc",
       "yt_uploaded": "2026-12-31T07:30:36.833399+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-31 10:00",
+      "source_id": "_f3Zf1b0Izs",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΠΑΝΣΕΡΡΑΪΚΟΣ 1997/98",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΝΣΕΡΡΑΪΚΟΣ 4-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/4HHUqEhjA6w",
+      "yt_id": "4HHUqEhjA6w",
+      "yt_uploaded": "2026-12-31T08:00:29.137258+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhmv6fPMClJ/",
+      "facebook": "https://www.facebook.com/reel/2623707624786765/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
