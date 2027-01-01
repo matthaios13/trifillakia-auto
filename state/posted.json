@@ -7781,10 +7781,22 @@
       "youtube": "https://youtube.com/shorts/hgZYC8RDNDw",
       "yt_id": "hgZYC8RDNDw",
       "yt_uploaded": "2027-01-01T12:00:28.067458+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhpwLuvlBlM/",
       "facebook": "https://www.facebook.com/reel/1221152414202381/",
       "errors": []
+    },
+    {
+      "slot": "show trif-K4jwSOKedqE-4",
+      "kind": "show_short",
+      "source_id": "show:trif-K4jwSOKedqE-4",
+      "source_title": "ROI MAT SHOW",
+      "title": "Έκπληξη: δύο εξτρέμ από τα αριστερά | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/-exVi8rEqMs",
+      "yt_id": "-exVi8rEqMs",
+      "yt_uploaded": "2027-01-01T12:58:34.389293+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
