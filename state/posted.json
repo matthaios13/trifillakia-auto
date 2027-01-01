@@ -425,7 +425,8 @@
     "e0waFDta2JU",
     "jid13DrQWEU",
     "V2_BlLXCB28",
-    "t0OTnw9Hi9s"
+    "t0OTnw9Hi9s",
+    "Kp3C0tHcqUA"
   ],
   "log": [
     {
@@ -7765,9 +7766,24 @@
       "youtube": "https://youtube.com/shorts/PPAXerutzPI",
       "yt_id": "PPAXerutzPI",
       "yt_uploaded": "2027-01-01T10:30:26.280267+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhpl34VzgoI/",
       "facebook": "https://www.facebook.com/reel/3208502796005560/",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-01 14:00",
+      "source_id": "Kp3C0tHcqUA",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΑΡΗΣ 1971/72",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 2-1! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/hgZYC8RDNDw",
+      "yt_id": "hgZYC8RDNDw",
+      "yt_uploaded": "2027-01-01T12:00:28.067458+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhpwLuvlBlM/",
+      "facebook": "https://www.facebook.com/reel/1221152414202381/",
       "errors": []
     }
   ],
