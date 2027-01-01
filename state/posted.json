@@ -424,7 +424,8 @@
     "gthNi9Qwn4k",
     "e0waFDta2JU",
     "jid13DrQWEU",
-    "V2_BlLXCB28"
+    "V2_BlLXCB28",
+    "t0OTnw9Hi9s"
   ],
   "log": [
     {
@@ -7752,7 +7753,22 @@
       "youtube": "https://youtube.com/shorts/D9RCMFqsKZA",
       "yt_id": "D9RCMFqsKZA",
       "yt_uploaded": "2027-01-01T09:06:29.479293+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2027-01-01 12:30",
+      "source_id": "t0OTnw9Hi9s",
+      "source_title": "2008-09 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 91-64",
+      "title": "ΝΙΚΗ ΣΤΟ ΝΤΕΡΜΠΙ! 🔥 ΠΑΟ – ΟΛΥΜΠΙΑΚΟΣ 91-64 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/PPAXerutzPI",
+      "yt_id": "PPAXerutzPI",
+      "yt_uploaded": "2027-01-01T10:30:26.280267+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhpl34VzgoI/",
+      "facebook": "https://www.facebook.com/reel/3208502796005560/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
