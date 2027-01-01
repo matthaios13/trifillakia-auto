@@ -7737,10 +7737,22 @@
       "youtube": "https://youtube.com/shorts/Z3FtqBxMioE",
       "yt_id": "Z3FtqBxMioE",
       "yt_uploaded": "2027-01-01T08:00:24.965127+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhpU0FNtacg/",
       "facebook": "https://www.facebook.com/reel/1934345264391411/",
       "errors": []
+    },
+    {
+      "slot": "show trif-K4jwSOKedqE-3",
+      "kind": "show_short",
+      "source_id": "show:trif-K4jwSOKedqE-3",
+      "source_title": "ROI MAT SHOW",
+      "title": "Δύο αριστεροί εξτρέμ για τον Παναθηναϊκό; | ROI MAT SHOW #shorts #elaoposeisai",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/D9RCMFqsKZA",
+      "yt_id": "D9RCMFqsKZA",
+      "yt_uploaded": "2027-01-01T09:06:29.479293+00:00",
+      "yt_state": "pending"
     }
   ],
   "tt_backlog_done": [
