@@ -184,7 +184,7 @@ def show_short(cfg, state, item_id):
                          "source_title": meta.get("show", ""), "title": meta["youtube_title"], "ok": False,
                          "youtube": f"https://youtube.com/shorts/{yt_id}", "yt_id": yt_id,
                          "yt_uploaded": datetime.now(ZoneInfo("UTC")).isoformat(),
-                         "yt_state": "pending" if pub.get("youtube_auto_public") else "private"})
+                         "yt_state": "pending" if pub.get("youtube_auto_public") and not meta.get("hold") else "private"})
     print(f"YouTube (ιδιωτικό): https://youtube.com/shorts/{yt_id}  ← {meta['youtube_title']}")
 
 
