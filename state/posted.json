@@ -428,7 +428,8 @@
     "t0OTnw9Hi9s",
     "Kp3C0tHcqUA",
     "vGda9lu5hIo",
-    "IPM6tuLzJhE"
+    "IPM6tuLzJhE",
+    "_BoR5SQdWDs"
   ],
   "log": [
     {
@@ -7837,9 +7838,24 @@
       "youtube": "https://youtube.com/shorts/Kmebr90hnQU",
       "yt_id": "Kmebr90hnQU",
       "yt_uploaded": "2027-01-01T17:00:27.018075+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhqSgsnitVX/",
       "facebook": "https://www.facebook.com/reel/1552101273479984/",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-01 21:30",
+      "source_id": "_BoR5SQdWDs",
+      "source_title": "1993-94 ΠΑΓΚΡΑΤΙ-ΠΑΝΑΘΗΝΑΙΚΟΣ 79-89",
+      "title": "ΕΤΣΙ ΠΑΙΖΕΙ ΤΟ ΤΡΙΦΥΛΛΙ! ☘️ ΠΑΓΚΡΑΤΙ – ΠΑΟ 79-89 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/V68y78V1PEY",
+      "yt_id": "V68y78V1PEY",
+      "yt_uploaded": "2027-01-01T19:30:28.396651+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhqjrUVhFI9/",
+      "facebook": "https://www.facebook.com/reel/1677903964083161/",
       "errors": []
     }
   ],
