@@ -423,7 +423,8 @@
     "x8knCbF_TG4",
     "gthNi9Qwn4k",
     "e0waFDta2JU",
-    "jid13DrQWEU"
+    "jid13DrQWEU",
+    "V2_BlLXCB28"
   ],
   "log": [
     {
@@ -7721,9 +7722,24 @@
       "youtube": "https://youtube.com/shorts/YYC1RumAsow",
       "yt_id": "YYC1RumAsow",
       "yt_uploaded": "2027-01-01T07:00:25.350240+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhpN3piq-HF/",
       "facebook": "https://www.facebook.com/reel/1206988305102707/",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-01 10:00",
+      "source_id": "V2_BlLXCB28",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ - ΟΦΗ 1968/69",
+      "title": "🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΦΗ 1-0! ☘️ #paofc #shorts",
+      "sport": "football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Z3FtqBxMioE",
+      "yt_id": "Z3FtqBxMioE",
+      "yt_uploaded": "2027-01-01T08:00:24.965127+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhpU0FNtacg/",
+      "facebook": "https://www.facebook.com/reel/1934345264391411/",
       "errors": []
     }
   ],
