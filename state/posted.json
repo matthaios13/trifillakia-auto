@@ -426,7 +426,8 @@
     "jid13DrQWEU",
     "V2_BlLXCB28",
     "t0OTnw9Hi9s",
-    "Kp3C0tHcqUA"
+    "Kp3C0tHcqUA",
+    "vGda9lu5hIo"
   ],
   "log": [
     {
@@ -7796,7 +7797,7 @@
       "youtube": "https://youtube.com/shorts/-exVi8rEqMs",
       "yt_id": "-exVi8rEqMs",
       "yt_uploaded": "2027-01-01T12:58:34.389293+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show trif-K4jwSOKedqE-m1",
@@ -7809,6 +7810,21 @@
       "yt_id": "ZmzOnpUx00k",
       "yt_uploaded": "2027-01-01T13:15:56.829377+00:00",
       "yt_state": "private"
+    },
+    {
+      "slot": "2027-01-01 17:00",
+      "source_id": "vGda9lu5hIo",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 67-57",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! ☘️ ΠΑΟ – ΑΕΚ 67-57 #paobc #shorts",
+      "sport": "basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/nBN5BRhLqkM",
+      "yt_id": "nBN5BRhLqkM",
+      "yt_uploaded": "2027-01-01T15:00:23.530618+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhqExEJsJ4M/",
+      "facebook": "https://www.facebook.com/reel/2162932800993088/",
+      "errors": []
     }
   ],
   "tt_backlog_done": [
