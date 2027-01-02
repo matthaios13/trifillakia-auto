@@ -7901,7 +7901,7 @@
       "youtube": "https://youtube.com/shorts/nOf72Wvr1ek",
       "yt_id": "nOf72Wvr1ek",
       "yt_uploaded": "2027-01-02T10:30:20.646402+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhsKqFPSGNa/",
       "facebook": "https://www.facebook.com/reel/1062243666151515/",
       "errors": []
@@ -7916,7 +7916,7 @@
       "youtube": "https://youtube.com/shorts/Q3AOLGzzJyE",
       "yt_id": "Q3AOLGzzJyE",
       "yt_uploaded": "2027-01-02T10:33:56.948771+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     }
   ],
   "tt_backlog_done": [
